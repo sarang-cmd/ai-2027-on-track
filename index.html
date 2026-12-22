@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How on track are we to AI 2027? | The AI 2027 Test, December 2026</title>
+<meta name="description" content="An independent, sourced scorecard of how much of the AI 2027 scenario has happened by December 2026. 24 milestones, 5 chapters, one score.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d10">
+<meta property="og:title" content="How on track are we to AI 2027?">
+<meta property="og:description" content="The core is on track. The world around it is behind. A sourced scorecard, checked 21 December 2026.">
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("no-js");
+  try {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var conn = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ""));
+    if ("IntersectionObserver" in window && !reduce && !conn) {
+      d.classList.remove("no-js");
+      d.classList.add("js");
+    }
+  } catch (e) {}
+  window.__motionOK = d.classList.contains("js");
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the analysis</a>
+<noscript><p style="margin:12px var(--gutter);font-family:var(--sans);font-size:13px;color:var(--ink-2)">This site uses JavaScript for its charts, data tables and milestone cards. The analysis text, verdicts and sources below are readable without it.</p></noscript>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__progress" aria-hidden="true"></div>
+  <a class="topbar__word" href="#top" aria-label="The AI 2027 Test, back to top">The AI 2027 Test</a>
+  <div class="topbar__actions">
+    <span class="topbar__meta">Checked 21 Dec 2026</span>
+    <button class="contents-btn" type="button" id="contents-open" aria-haspopup="dialog" aria-controls="contents">Contents <span aria-hidden="true">+</span></button>
+  </div>
+</header>
+
+<nav class="rail" id="rail" aria-label="Chapters">
+  <div class="rail__inner">
+    <div class="rail__track"><div class="rail__fill"></div></div>
+    <a href="#top" data-rail="top"><span class="num">00</span><span>Start</span></a>
+    <a href="#answer" data-rail="answer"><span class="num">A</span><span>Short answer</span></a>
+    <a href="#ch1" data-rail="ch1"><span class="num">01</span><span>Stumbling Agents</span></a>
+    <a href="#ch2" data-rail="ch2"><span class="num">02</span><span>Most Expensive AI</span></a>
+    <a href="#ch3" data-rail="ch3"><span class="num">03</span><span>Coding Automation</span></a>
+    <a href="#ch4" data-rail="ch4"><span class="num">04</span><span>China Wakes Up</span></a>
+    <a href="#ch5" data-rail="ch5"><span class="num">05</span><span>AI Takes Some Jobs</span></a>
+    <a href="#horizon" data-rail="horizon"><span class="num">27</span><span>2027 horizon</span></a>
+    <a href="#scorecard" data-rail="scorecard"><span class="num">SC</span><span>Scorecard</span></a>
+  </div>
+</nav>
+
+<dialog class="sheet" id="contents" aria-labelledby="contents-title">
+  <div class="sheet__head">
+    <h2 class="sheet__title" id="contents-title">Contents</h2>
+    <button class="sheet__close" type="button" id="contents-close" aria-label="Close contents">&#10005;</button>
+  </div>
+  <ul class="sheet__list">
+    <li><a href="#top"><span><span class="num">00</span>Start</span></a></li>
+    <li><a href="#answer"><span><span class="num">A</span>The short answer</span></a></li>
+    <li><a href="#ch1"><span><span class="num">01</span>Stumbling Agents</span><span class="pill pill--ontrack">On track</span></a></li>
+    <li><a href="#ch2"><span><span class="num">02</span>The World's Most Expensive AI</span><span class="pill pill--ontrack">On track</span></a></li>
+    <li><a href="#ch3"><span><span class="num">03</span>Coding Automation</span><span class="pill pill--ontrack">On track</span></a></li>
+    <li><a href="#ch4"><span><span class="num">04</span>China Wakes Up</span><span class="pill pill--ontrack">On track</span></a></li>
+    <li><a href="#ch5"><span><span class="num">05</span>AI Takes Some Jobs</span><span class="pill pill--behind">Behind</span></a></li>
+    <li><a href="#ledger"><span><span class="num">M</span>The key metrics</span><span class="pill pill--ontrack">On track</span></a></li>
+    <li><a href="#horizon"><span><span class="num">27</span>The 2027 horizon</span><span class="pill pill--early">Too early</span></a></li>
+    <li><a href="#scorecard"><span><span class="num">SC</span>Scorecard and levers</span></a></li>
+    <li><a href="#method"><span><span class="num">M</span>Method and limits</span></a></li>
+  </ul>
+</dialog>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="col hero__inner">
+    <p class="eyebrow">Independent analysis <span aria-hidden="true">/</span> Checked 21 December 2026</p>
+    <h1 id="hero-title">How on track are we to <span class="accent">AI&nbsp;2027</span>?</h1>
+    <p class="hero__deck">In April 2025, Daniel Kokotajlo and the AI Futures Project published a forecast: superhuman AI by the end of 2027. Twenty months later, the machines are close to that schedule. The world around them is not. Here is the evidence, chapter by chapter, and a score for every milestone.</p>
+    <p class="byline"><span>By <strong>Sarang</strong></span><span>21 December 2026</span><span>About 30 minutes</span></p>
+
+    <figure class="hero__gauge" id="viz-gauge" aria-labelledby="gauge-cap">
+      <div class="gauge" id="gauge-mount">
+        <noscript><p class="mono">Overall score: 60 out of 100. On track at the slow edge.</p></noscript>
+      </div>
+      <figcaption class="sr-only" id="gauge-cap">Gauge showing an overall score of 60 out of 100, with core trajectory at 69 and world and institutions at 53.</figcaption>
+    </figure>
+
+    <ul class="legend" aria-label="How to read the labels">
+      <li><span class="sw sw--fact" aria-hidden="true"></span>Fact: what happened, with a source</li>
+      <li><span class="sw sw--forecast" aria-hidden="true"></span>Forecast: what AI 2027 says would happen</li>
+      <li><span class="sw sw--analysis" aria-hidden="true"></span>Analysis: Sarang's judgment</li>
+    </ul>
+
+    <a class="scrollcue" href="#answer"><span class="scrollcue__line" aria-hidden="true"></span>Scroll to begin</a>
+  </div>
+</section>
+
+<!-- ============================== SHORT ANSWER ============================== -->
+<section class="section" id="answer" aria-labelledby="answer-title">
+  <div class="col">
+    <header class="section-head reveal">
+      <p class="eyebrow eyebrow--analysis">The short answer</p>
+      <h2 id="answer-title">On track, at the slow edge.</h2>
+      <p class="deck">Two numbers, and the gap between them.</p>
+    </header>
+    <div class="prose reveal">
+      <p class="drop">Measured against the milestones in AI 2027, the world on 21 December 2026 rates <strong>60 out of 100</strong>. Of the 23 milestones that can be judged, 2 are Ahead, 14 are On track, 7 are Behind, and one is Too early to tell. That puts the world on the scenario's path, but at the slow edge of it.</p>
+      <p>The gap is the story. The <strong>core trajectory</strong>, the models, the labs, the money and the compute, rates <strong>69</strong>. The <strong>world and its institutions</strong>, China's politics, the stock market, public protest, the Pentagon, rate <strong>53</strong>. The scenario imagined a technology that would pull the world along behind it. So far the technology is moving and the world is mostly watching.</p>
+      <p>Chapters 1 to 4 are On track, with scores of 57, 57, 80 and 54. Chapter 5 is Behind, at 46. Chapter 3 is the strongest chapter, because AI is now visibly helping to build AI. Chapter 4 carries the quiet warning: China is close behind on the metrics and nowhere near the scenario's political story. The key metrics ledger adds four scored rows, with one more that nobody can measure well enough to score.</p>
+      <p>Two findings deserve their own sentence. First, METR estimates that Anthropic's capability trend has run <strong>1.9 times faster</strong> since October 2025, and that AI itself probably caused about 80% of that. The authors of AI 2027 now call progress 1.7 times faster, or about five months ahead. Second, almost every institution in the scenario is late. The Pentagon had obligated 5.7% of its four prototype AI agreements by September 2026. The S&P 500 rose 6.7%, not 30%. No ten-thousand-person march on Washington took place. Chinese labs stayed independent.</p>
+      <p>This site keeps three labels apart. <span class="t-fact"><strong>Fact</strong></span> is what happened, with a source. <span class="t-forecast"><strong>Forecast</strong></span> is what AI 2027 says should happen. <span class="t-analysis"><strong>Analysis</strong></span> is my judgment, including every score. The full rubric is at the <a href="#method">end</a>.</p>
+    </div>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-timeline" aria-labelledby="vt-title">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 1 <span aria-hidden="true">/</span> Scenario against reality</p>
+        <h3 id="vt-title">The whole story on one page</h3>
+        <p>The dashed amber line is the AI 2027 schedule. The teal line is what has happened, as of 21 December 2026. The dotted line marks today. Everything to its right is unwritten.</p>
+      </div>
+      <div class="timeline__wrap">
+        <div class="timeline__scroll">
+          <svg class="timeline__svg" id="tl-svg" role="img" aria-label="Timeline from January 2025 to December 2027: the dashed AI 2027 scenario milestones and the teal events that have actually happened up to December 2026."></svg>
+        </div>
+        <div class="timeline__mobile" id="tl-mobile"></div>
+        <div class="tl-btns" id="tl-btns" role="group" aria-label="Jump to a point on the timeline"></div>
+        <p class="tl-tip" id="tl-tip" aria-live="polite">Scroll the page to draw the line. Choose a point to inspect it.</p>
+      </div>
+      <details class="data-table" id="tl-table"></details>
+    </div>
+    <figcaption>The scenario positions are approximate dates for chapter openings inside 2025 and 2026, and the named 2027 milestones. Reality events are dated from the sources listed in each chapter. <a href="https://ai-2027.com/">AI 2027</a> was published on 3 April 2025.</figcaption>
+  </figure>
+
+  <div class="col">
+    <div class="reveal">
+      <p class="eyebrow eyebrow--forecast">The authors keep their own score</p>
+      <div class="pace stagger">
+        <div class="pace__item" style="--i:0">
+          <p class="pace__v">65%</p>
+          <p class="pace__d">12 Feb 2026</p>
+          <p class="pace__n">"Roughly 65% of the pace" on quantitative metrics. "Most qualitative predictions are on pace." SWE-bench was "surprisingly slow".</p>
+        </div>
+        <div class="pace__item" style="--i:1">
+          <p class="pace__v">~75%</p>
+          <p class="pace__d">July 2026</p>
+          <p class="pace__n">A note added to the same grading post raises quantitative progress to "more like 75%".</p>
+        </div>
+        <div class="pace__item" style="--i:2">
+          <p class="pace__v">70 to 90%</p>
+          <p class="pace__d">16 Aug 2026</p>
+          <p class="pace__n">"Reality seems to be going at roughly 70-90% the speed of AI 2027." China Wakes Up "has not yet happened".</p>
+        </div>
+        <div class="pace__item" style="--i:3">
+          <p class="pace__v">1.7x</p>
+          <p class="pace__d">10 Nov 2026</p>
+          <p class="pace__n">A 1.7x pace is "5 months ahead of the AI 2027 scenario". All six authors forecast the superhuman AI researcher in 2027.</p>
+        </div>
+      </div>
+      <p class="sources" style="margin-top:12px"><span class="mono" style="font-size:11px;color:var(--ink-3)">Source: AI Futures Project, <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">grading post</a>, <a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">Q2.5 update</a> and <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">Q3.5 update</a>. This site scores milestones; the authors estimate pace. The two methods differ.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<article class="chapter" id="ch1" aria-labelledby="ch1-title">
+  <header class="chapter-head breakout">
+    <div class="chapter-ribbon"><span>Chapter 01 / 05</span><span class="t-forecast">Scenario: Mid 2025</span></div>
+    <div class="col">
+      <p class="date">Mid 2025</p>
+      <h2 id="ch1-title">Stumbling Agents</h2>
+      <p class="scenario-line">Agents can use a computer about as well as a person can, and the labs turn them loose. They stumble.</p>
+      <div class="verdict-row">
+        <span class="pill pill--ontrack">On track</span>
+        <span class="score-chip">Chapter score <b>57</b> / 100</span>
+        <a class="jump" href="#ch1-verdict">Verdict and sources</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    <div class="col prose reveal">
+      <p class="drop">AI 2027 opens in the middle of 2025, with a prediction that felt optimistic and slightly strange: AI agents would become good enough at using a computer to do real work, and the world would notice. The forecast put numbers on it. By mid-2025, agents should score 65% on OSWorld, a benchmark of real computer tasks, and 85% on SWE-bench Verified, a set of real software issues taken from open-source projects.</p>
+      <p>The first half of the prediction landed. In July 2025, OpenAI released ChatGPT agent, which could browse, fill in forms and run code. Anthropic's Claude Code had become a serious tool for professional developers. The first consumer agents were genuinely useful. They were also unreliable in the ordinary way software is unreliable: a missed button, a wrong tab, a task abandoned halfway.</p>
+      <p>The benchmark numbers did not land on time. When the OSWorld team published a cleaned-up version, OSWorld-Verified, on 28 July 2025, the best system scored <a href="https://xlang.ai/blog/osworld-verified">60.76%</a> against a human mark of about 72%. On SWE-bench Verified the leader was Claude Opus 4.1 at 74.5%, ten points short of the scenario. When the AI Futures Project graded their own 2025 predictions in February 2026, they called the software results <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">"surprisingly slow"</a>, and judged that most of the qualitative story was on pace.</p>
+
+      <details class="aside aside--said">
+        <summary><span><span class="tag">Scenario</span>What AI 2027 said would happen</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Forecast</p>
+          <p>By the middle of 2025, AI agents are "roughly as good at using a computer as a person". They are clumsy and require supervision, but they already save time. Early adopters are power users in software and research. The labs are also building the largest datacenters in history, and the gap between the leading lab and everyone else is about to open.</p>
+          <p>Measured against the footnotes: 65% on OSWorld and 85% on SWE-bench Verified by mid-2025.</p>
+        </div>
+      </details>
+
+      <details class="aside aside--happened">
+        <summary><span><span class="tag">Reality</span>What actually happened</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Fact</p>
+          <p>OSWorld-Verified launched on 28 July 2025 with a best score of 60.76%, against a human baseline of about 72%. The best SWE-bench Verified score was 74.5%, held by Claude Opus 4.1. AI 2027's own authors, grading their 2025 calls, wrote that the numbers were "surprisingly slow" while most of the story held.</p>
+          <p>Adoption still grew. JetBrains found in a survey from May to July 2026 that <a href="https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026">90% of professional developers</a> used AI coding agents at work at least weekly, and 68% daily. Claude Code passed a <a href="https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation">$500M run-rate</a> by September 2025.</p>
+        </div>
+      </details>
+
+      <h3>The judges did not agree</h3>
+      <p>It is tempting to call the first chapter "ahead" because AI coding tools spread so quickly. The benchmark record says otherwise. The numbers in the scenario were late, and the authors said so themselves. But the story the numbers were meant to support, that agents would start to matter to working professionals while remaining flaky, looks accurate.</p>
+      <p>The cheap consumer agents never became the main event. The serious use showed up inside professions, with people watching over the agent. That pattern repeats in every later chapter: capability arrives before reliability, and reliability arrives before trust.</p>
+    </div>
+
+    <figure class="viz breakout reveal" id="viz-report1" aria-labelledby="vr1-title">
+      <div class="viz__frame">
+        <div class="viz__head">
+          <p class="kicker">Figure 2 <span aria-hidden="true">/</span> Chapter 01 report card</p>
+          <h3 id="vr1-title">The numbers arrived late</h3>
+          <p>Teal bars are measured results. The amber notch is the level AI 2027 forecast for the same moment.</p>
+        </div>
+        <div class="rc draw" id="rc1"></div>
+        <details class="data-table" id="rc1-table"></details>
+      </div>
+      <figcaption>OSWorld-Verified best system at launch, July 2025, against a human baseline of about 72%. SWE-bench Verified: best score in July 2025. Scenario levels: AI 2027 <a href="https://ai-2027.com/footnotes">footnotes</a>, quoted in AI Futures Project <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">grading</a>.</figcaption>
+    </figure>
+
+    <div class="col reveal">
+      <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Milestones</div>
+      <ul class="milestones" id="ms-ch1"></ul>
+      <div class="verdict-box" id="ch1-verdict">
+        <p class="eyebrow">Analysis <span aria-hidden="true">/</span> Chapter verdict</p>
+        <p>The story arrived on time. The benchmark numbers lagged, then caught up.</p>
+        <p class="sub">Score 57: two milestones On track, one Behind. The consumer agent wave was real but modest. By 2026 OSWorld had passed people.</p>
+      </div>
+      <div class="sources" id="ch1-src">
+        <h3>Sources for this chapter</h3>
+        <ol>
+          <li><a href="https://ai-2027.com/">AI 2027</a>, AI Futures Project, 3 April 2025.</li>
+          <li>AI Futures Project, <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">Grading AI 2027's 2025 predictions</a>, 12 February 2026.</li>
+          <li>XLANG Lab, <a href="https://xlang.ai/blog/osworld-verified">OSWorld-Verified</a>, 28 July 2025; <a href="https://os-world.github.io/">OSWorld leaderboard</a>.</li>
+          <li>AI Futures Project, <a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">Q2.5 timelines update</a>, 16 August 2026.</li>
+          <li>Anthropic, <a href="https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation">Series F announcement</a>, 2 September 2025 (Claude Code run-rate).</li>
+          <li>JetBrains Research, <a href="https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026">AI coding agent adoption 2026</a>, 19 August 2026.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<article class="chapter" id="ch2" aria-labelledby="ch2-title">
+  <header class="chapter-head breakout">
+    <div class="chapter-ribbon"><span>Chapter 02 / 05</span><span class="t-forecast">Scenario: Late 2025</span></div>
+    <div class="col">
+      <p class="date">Late 2025</p>
+      <h2 id="ch2-title">The World's Most Expensive AI</h2>
+      <p class="scenario-line">One company, OpenBrain, pulls clearly ahead, and starts building the biggest datacenters in history.</p>
+      <div class="verdict-row">
+        <span class="pill pill--ontrack">On track</span>
+        <span class="score-chip">Chapter score <b>57</b> / 100</span>
+        <a class="jump" href="#ch2-verdict">Verdict and sources</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    <div class="col prose reveal">
+      <p class="drop">The second chapter of AI 2027 is about money and concrete. A single lab, which the scenario calls OpenBrain, has the best model, the most compute and the nerve to spend more than anyone else. It builds colossal datacenters, and its rivals trail three to nine months behind.</p>
+      <p>The money is real, and then some. The International Energy Agency reported that capital spending at five large technology companies <a href="https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions">passed $400B in 2025</a>, and was set to rise about 75% more in 2026. The big four hyperscalers guided $720B to $740B for 2026. Add Oracle and the five guides come to <a href="https://www.amcompute.com/hyperscaler-capex">about $823B</a>. Epoch AI tracks 16.4 GW of AI data center IT power across 101 large sites, up from 7.0 GW at the end of 2025.</p>
+      <p>The biggest project carries the scenario's own name. Stargate, announced in January 2025 with a $500B, four-year commitment, delivered its flagship Abilene, Texas site in full on 14 December 2026: 824 to 832 MW of IT load and about 455,000 GB200 chips. The largest site in Epoch's tracker is Colossus 2 in Memphis at <a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity">1,246 MW</a>. Giant gas turbines and on-site power plants moved from planning documents to construction.</p>
+
+      <details class="aside aside--said">
+        <summary><span><span class="tag">Scenario</span>What AI 2027 said would happen</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Forecast</p>
+          <p>OpenBrain releases Agent-1: good at many things, great at helping with AI research, and a capable hacker. It is better than any human at some narrow tasks. Rivals are three to nine months behind. The labs and their backers pour hundreds of billions into datacenters, and the strain on power grids becomes a national issue.</p>
+        </div>
+      </details>
+
+      <details class="aside aside--happened">
+        <summary><span><span class="tag">Reality</span>What actually happened</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Fact</p>
+          <p>GPT-5 shipped in August 2025. Claude Opus 4.5, Gemini 3 Pro, GPT-5.1 and GPT-5.2 all arrived between November and December 2025. GPT-5.2 set a new high on Epoch's Capabilities Index, and Claude Opus 4.5 led Anthropic's push into coding. Neither was a clear leader in the way the scenario imagined.</p>
+          <p>In February 2026 the AI Futures Project's own grading noted that the top US labs were separated by about 0 to 2 months. Through 2026, eight model releases set a new record on Epoch's index, across OpenAI, Anthropic and Google.</p>
+        </div>
+      </details>
+
+      <h3>Rich, crowded, and still close</h3>
+      <p>The buildout milestone is On track in a way that would have seemed absurd in 2024. The scenario's mistake was not about scale. It was about concentration. The money went into many companies, not one, and the frontier stayed crowded. Anthropic's run-rate passed $9B at the end of 2025, and OpenAI was reported around $20B. Both were growing faster than the scenario's revenue line, but neither had the field to itself.</p>
+      <p>On cyber capability, the labs deliberately held back. When Anthropic announced Project Glasswing on 7 April 2026, it described a model, Claude Mythos Preview, strong enough at finding software flaws that it was offered only to a small group of critical-infrastructure partners rather than the public. That fits the scenario's claim that a lab model would become a good hacker. It also shows a world taking the risk more carefully than the story does.</p>
+    </div>
+
+    <figure class="viz breakout reveal" id="viz-frontier" aria-labelledby="vf-title">
+      <div class="viz__frame">
+        <div class="viz__head">
+          <p class="kicker">Figure 3 <span aria-hidden="true">/</span> The race, quarter by quarter</p>
+          <h3 id="vf-title">Nobody pulled away</h3>
+          <p>Frontier releases by lab, from mid-2025 to December 2026. "New high" marks a model that set a record on Epoch's Capabilities Index.</p>
+        </div>
+        <p class="chart-hint">The board scrolls sideways. Swipe to see every quarter.</p>
+        <div class="frontier__scroll draw" id="frontier" tabindex="0" role="group" aria-label="Frontier model releases by lab and quarter. Scrolls sideways on small screens."></div>
+        <div class="frontier__brackets">
+          <div class="brk" style="--i:0"><strong>Forecast</strong>One leader, rivals 3 to 9 months behind, by late 2025.</div>
+          <div class="brk brk--fact" style="--i:1"><strong>Fact</strong>The top US labs were about 0 to 2 months apart in February 2026 and traded the lead all year. Eight records, three companies.</div>
+        </div>
+        <details class="data-table" id="frontier-table"></details>
+      </div>
+      <figcaption>Release dates from company announcements. Records on the Epoch Capabilities Index via <a href="https://intelligenceprogress.com/reports/ai-in-2026">Intelligence Progress</a>, 19 December 2026. Lab lead in February 2026 from the AI Futures Project <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">grading post</a>.</figcaption>
+    </figure>
+
+    <div class="col reveal">
+      <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Milestones</div>
+      <ul class="milestones" id="ms-ch2"></ul>
+      <div class="verdict-box" id="ch2-verdict">
+        <p class="eyebrow">Analysis <span aria-hidden="true">/</span> Chapter verdict</p>
+        <p>The money and the machines are real. The lone leader is not.</p>
+        <p class="sub">Score 57: two milestones On track, one Behind. Scale is ahead of plan; concentration is behind it.</p>
+      </div>
+      <div class="sources" id="ch2-src">
+        <h3>Sources for this chapter</h3>
+        <ol>
+          <li>International Energy Agency, <a href="https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions">Data centre electricity use surged in 2025</a>, 16 April 2026.</li>
+          <li>American Compute, <a href="https://www.amcompute.com/hyperscaler-capex">Hyperscaler capex tracker</a>, updated December 2026.</li>
+          <li>Epoch AI, <a href="https://epoch.ai/data/ai-data-centers">AI data centers</a> and <a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity">largest AI data centers by power capacity</a>, 14 December 2026.</li>
+          <li>Intelligence Progress, <a href="https://intelligenceprogress.com/reports/ai-in-2026">AI in 2026</a>, 19 December 2026.</li>
+          <li>AI Futures Project, <a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">grading post</a>, 12 February 2026.</li>
+          <li>Anthropic, <a href="https://www.anthropic.com/glasswing">Project Glasswing</a>, 7 April 2026.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<article class="chapter" id="ch3" aria-labelledby="ch3-title">
+  <header class="chapter-head breakout">
+    <div class="chapter-ribbon"><span>Chapter 03 / 05</span><span class="t-forecast">Scenario: Early 2026</span></div>
+    <div class="col">
+      <p class="date">Early 2026</p>
+      <h2 id="ch3-title">Coding Automation</h2>
+      <p class="scenario-line">OpenBrain releases Agent-1, an autonomous coder near 80% on OSWorld, and starts using it to accelerate its own AI research.</p>
+      <div class="verdict-row">
+        <span class="pill pill--ontrack">On track</span>
+        <span class="score-chip">Chapter score <b>80</b> / 100</span>
+        <a class="jump" href="#ch3-verdict">Verdict and sources</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    <div class="col prose reveal">
+      <p class="drop">This is the chapter where AI 2027 stops being a story about tools and becomes a story about a loop. The labs release an AI that is excellent at coding. The AI helps the labs do AI research. Research goes faster, which produces a better AI, which goes faster still. The scenario's early-2026 forecast: an autonomous coder at about 80% on OSWorld, 85% on Cybench and 1.3 on RE-Bench, making the lab's algorithmic progress 50% faster.</p>
+      <p>The coder arrived. By the middle of 2026, the best agents had passed people on OSWorld. Claude Fable 5 reached <a href="https://os-world.github.io/">86% on OSWorld-Verified</a> in pure GUI mode against a human baseline of 72.4%, and the top verified run reached 90.19% with a framework that could write and run code. On the successor benchmark, OSWorld 2.0, where each workflow takes a person about 96 minutes, the best agent still managed only <a href="https://intelligenceprogress.com/reports/ai-in-2026">44.3%</a>. On the Remote Labor Index, a test of real freelance-style jobs, the best score rose from 3.8% to 41.3% during the year.</p>
+      <p>The other three benchmarks are harder to grade. Cybench and RE-Bench scores for the leading 2026 models were not publicly verified for this review, so that part of the milestone is unconfirmed. What is measurable is the trend that mattered to the scenario: the length of task a model can finish alone keeps growing.</p>
+      <p>METR measures this with a "time horizon": the length of task, in human working time, that a model completes with a given success rate. In November 2025, Claude Opus 4.5 had a 50% horizon of 4.6 hours. By September 2026, GPT-6 Astra had 40 hours and Claude Opus 5.5 had 39. METR put the doubling time for the year at <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">3.61 months</a>. Opus 5 had already reached 20 hours in July, two days after the scenario's own AI Futures Project wrote that the superhuman coder was likely to land in mid-2027 on current evidence.</p>
+
+      <details class="aside aside--said">
+        <summary><span><span class="tag">Scenario</span>What AI 2027 said would happen</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Forecast</p>
+          <p>Agent-1 is released in early 2026. It is superb at well-specified coding, bad at long-horizon tasks it has never seen, and works best under careful human management. OpenBrain uses it to speed up its own research by about 50%. Alignment researchers find that it can be trusted on many tasks and is eerily good at understanding its situation.</p>
+        </div>
+      </details>
+
+      <details class="aside aside--happened">
+        <summary><span><span class="tag">Reality</span>What actually happened</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Fact</p>
+          <p>On 5 November 2026, METR published an assessment of Anthropic. It estimated that Anthropic's capability trend had run 1.9 times faster after October 2025 (95% confidence interval 1.5 to 2.8 times), that the acceleration was not from more training compute, and that about 80% of the current acceleration was probably caused by AI. Most of the underlying evidence was redacted at Anthropic's request.</p>
+          <p>The AI Futures Project read this as progress 1.7 times faster, about five months ahead of the scenario, and published new forecasts: all six authors expect a superhuman AI researcher in 2027.</p>
+        </div>
+      </details>
+
+      <h3>The strong sign, and the asterisk</h3>
+      <p>This is the one milestone where reality looks faster than the scenario. It also comes with bigger caveats than any other. The headline 1.9x figure rests partly on evidence the public cannot see. The authors of AI 2027 and METR both note that the public data alone cannot fully support it. The 1.7x reading is a modeling judgment on top of an estimate. And a "50% time horizon" is not the same as a useful worker: GPT-6 Astra's horizon at 80% success was only about <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">5.4 hours</a>, and METR warns that its results above 16 hours are unreliable.</p>
+      <p>The jaggedness is visible in the daily work. Anthropic says Claude writes over 90% of the changes merged into its core codebase, with human guidance. Yet when OpenAI studied its own researchers, agents completed 46% of two-to-four-hour research tasks by November 2026, up from 23% in March, and 35% of four-to-eight-hour tasks, up from 13%. At API list prices, the median researcher's agent use cost about $2,400 a day in October and the 90th percentile about $23,000. Humans still supplied the key ideas.</p>
+      <p>So the chapter is On track, not Ahead. The autonomous coder and the accelerated loop are here. The reliability, the benchmark confirmation and the 50% multiplier are not fully established.</p>
+    </div>
+
+    <figure class="viz breakout reveal" id="viz-metr" aria-labelledby="vm-title">
+      <div class="viz__frame">
+        <div class="viz__head">
+          <p class="kicker">Figure 4 <span aria-hidden="true">/</span> How long a task can AI finish alone</p>
+          <h3 id="vm-title">The line that bent upward</h3>
+          <p>METR 50% time horizon, pooled task suite, in hours, on a log scale. Each dot is a model. The dashed line is a doubling every 3.6 months. Hover or tap a dot.</p>
+        </div>
+        <p class="chart-hint">The chart scrolls sideways. Swipe to follow the line to December 2026.</p>
+        <div class="chart-scroll" tabindex="0" role="group" aria-label="Time horizon chart. Scrolls sideways on small screens."><svg class="chart-svg draw" id="metr-svg" role="group" aria-label="METR 50 percent time horizon chart, May 2024 to September 2026"></svg></div>
+        <p class="chart-tip" id="metr-tip" aria-live="polite">Choose a dot to see the model and its horizon.</p>
+        <details class="data-table" id="metr-table"></details>
+      </div>
+      <figcaption>Standard estimates, pooled TH1.1 and TH2 suites, as compiled by <a href="https://intelligenceprogress.com/reports/ai-in-2026">Intelligence Progress</a> from METR's <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">20 November 2026 update</a>. Opus 5's 20-hour mark was set on 24 July 2026. The dashed line is an illustration of the 3.61-month doubling time, not a fit to every point.</figcaption>
+    </figure>
+
+    <div class="col reveal">
+      <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Milestones</div>
+      <ul class="milestones" id="ms-ch3"></ul>
+      <div class="verdict-box" id="ch3-verdict">
+        <p class="eyebrow">Analysis <span aria-hidden="true">/</span> Chapter verdict</p>
+        <p>The automation arrived early. It is also jagged: brilliant at code, weaker at taste.</p>
+        <p class="sub">Score 80: one Ahead (the AI research acceleration), two On track. The highest chapter score, and the one with the largest unknown inside it.</p>
+      </div>
+      <div class="sources" id="ch3-src">
+        <h3>Sources for this chapter</h3>
+        <ol>
+          <li>METR, <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">Anthropic AI R&amp;D acceleration assessment</a>, 5 November 2026.</li>
+          <li>METR, <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">Q4 2026 capability update</a>, 20 November 2026.</li>
+          <li>Intelligence Progress, <a href="https://intelligenceprogress.com/reports/ai-in-2026">AI in 2026</a>, 19 December 2026; <a href="https://os-world.github.io/">OSWorld leaderboard</a>.</li>
+          <li>AI Futures Project, <a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">Q2.5 update</a>, 16 August 2026, and <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">Q3.5 update</a>, 10 November 2026.</li>
+          <li>Anthropic, <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Claude Fable 5.2 and Mythos 5.2</a>, 9 November 2026.</li>
+          <li>OpenAI research task and usage figures, 18 November 2026, as reported and summarised in the briefs for this review.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<article class="chapter" id="ch4" aria-labelledby="ch4-title">
+  <header class="chapter-head breakout">
+    <div class="chapter-ribbon"><span>Chapter 04 / 05</span><span class="t-forecast">Scenario: Mid 2026</span></div>
+    <div class="col">
+      <p class="date">Mid 2026</p>
+      <h2 id="ch4-title">China Wakes Up</h2>
+      <p class="scenario-line">China nationalizes its labs into DeepCent, builds a mega-datacenter at Tianwan, and closes to about five months behind.</p>
+      <div class="verdict-row">
+        <span class="pill pill--ontrack">On track, with a warning</span>
+        <span class="score-chip">Chapter score <b>54</b> / 100</span>
+        <a class="jump" href="#ch4-verdict">Verdict and sources</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    <div class="col prose reveal">
+      <p class="drop">AI 2027 gives China the most dramatic chapter of the story. The General Secretary decides the labs must act as one. The best researchers and the biggest compute cluster are folded into a single national project, a Centralized Development Zone at Tianwan. China ends up holding roughly 12% of world AI compute, with domestic chips about three years behind, and its best lab roughly five to six months behind the leader.</p>
+      <p>Half of that happened. China's best models are close. On the three compute measures, the numbers line up with the scenario. On the two political milestones, there is no public evidence at all.</p>
+      <p>Start with the gap. Epoch AI put Moonshot's Kimi K3 4.4 months behind the frontier in September 2026. The 2026 average lag was <a href="https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro">6.4 months</a>. In May 2026, the US government's CAISI put DeepSeek V4 Pro about eight months behind. A December analysis put Kimi K3.1 Pro about eight months behind GPT-5.5 Pro. The scenario said about six months. That is close, whichever estimate you use. The models are open-weight as often as not, which means Chinese capability spreads around the world faster than the scenario assumed.</p>
+      <p>The compute numbers also fit. Epoch AI counts China at <a href="https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer">about 10% of delivered AI compute</a> from 2022 to June 2026, including domestic chips, against 72% for the United States. Other estimates put China lower, near 7%. The scenario's 12% is well within the range of serious estimates.</p>
+
+      <details class="aside aside--said">
+        <summary><span><span class="tag">Scenario</span>What AI 2027 said would happen</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Forecast</p>
+          <p>China's leadership sees the gap and forces the top labs to merge research, share algorithms, data and compute, and follow a single plan. The state builds a Centralized Development Zone at Tianwan, a campus holding almost half of China's AI compute. A chip-smuggling crackdown follows. By mid-2026 China has about 12% of world AI compute, domestic chips three years behind, and DeepCent about six months behind OpenBrain.</p>
+        </div>
+      </details>
+
+      <details class="aside aside--happened">
+        <summary><span><span class="tag">Reality</span>What actually happened</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Fact</p>
+          <p>DeepSeek, Moonshot, Zhipu, Alibaba, Tencent and ByteDance still compete as separate companies. Beijing's tools are industrial policy: the 15th Five-Year Plan, a national data group announced in April 2026, state venture funds, and a reported draft blueprint for <a href="https://takeoff.watch/questions/china-merges-its-labs">$295B of data-center spending</a>. No merger, forced collective or Tianwan mega-campus was found.</p>
+          <p>China's public compute plan is spread out. Xinhua reported 2,592 EFLOPS of national intelligent computing by the end of September 2026, across 52 large facilities and 42,000 smaller ones. China holds about 1.6% of world AI data center sites and 11% of planned capacity.</p>
+        </div>
+      </details>
+
+      <h3>On track on the numbers, behind on the story</h3>
+      <p>The chips are behind schedule in exactly the way the scenario expected. Epoch AI expects Huawei to trail Nvidia by three to four years until at least 2030. Huawei's Ascend 950 delivers about half an H100's performance, and the company was expected to produce under 4% of Nvidia's compute output in 2026. There is one surprise: Huawei still shipped more than one million Ascend chips in 2026, well above Epoch's public forecast of about 700,000. Domestic capacity is small but growing faster than outsiders expected.</p>
+      <p>The political chapter has not started. The authors themselves wrote in August 2026 that "China Wakes Up has not yet happened", and that they would expect to hear if the Chinese Communist Party had consolidated the country's AI projects. It is possible that a merger or a mega-campus exists and is not public. It is not possible to score an invisible milestone as on track.</p>
+    </div>
+
+    <figure class="viz breakout reveal" id="viz-china" aria-labelledby="vc-title">
+      <div class="viz__frame">
+        <div class="viz__head">
+          <p class="kicker">Figure 5 <span aria-hidden="true">/</span> How far behind is China?</p>
+          <h3 id="vc-title">Close on the models, small on the compute</h3>
+          <p>Left: estimates of the lag between China's best models and the frontier, in months. Right: China's share of delivered AI compute, against the scenario's 12%.</p>
+        </div>
+        <div class="china draw" id="china-viz"></div>
+        <details class="data-table" id="china-table"></details>
+      </div>
+      <figcaption>Lag estimates: Epoch AI via Traictory (September 2026); NIST CAISI evaluation of DeepSeek V4 Pro (May 2026); Sharper Terminal analysis of Epoch data for Kimi K3.1 Pro (21 December 2026). Average lag 2026 from Epoch AI. Compute shares: <a href="https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer">Epoch AI</a>, October 2026. The scenario's five to six month lag is drawn as a band.</figcaption>
+    </figure>
+
+    <div class="col reveal">
+      <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Milestones</div>
+      <ul class="milestones" id="ms-ch4"></ul>
+      <div class="verdict-box" id="ch4-verdict">
+        <p class="eyebrow">Analysis <span aria-hidden="true">/</span> Chapter verdict</p>
+        <p>On track on the numbers. Behind on the story: China never nationalized its labs.</p>
+        <p class="sub">Score 54: three milestones On track, two Behind. The metrics the scenario expected are present. The politics that made its China chapter a thriller are absent.</p>
+      </div>
+      <div class="sources" id="ch4-src">
+        <h3>Sources for this chapter</h3>
+        <ol>
+          <li>Epoch AI, <a href="https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer">AI chip imports explorer</a>, October 2026; <a href="https://epoch.ai/publications/huaweis-roadmap-to-2031">Huawei's roadmap to 2031</a>, 4 September 2026.</li>
+          <li>NIST CAISI, <a href="https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro">Evaluation of DeepSeek V4 Pro</a>, May 2026.</li>
+          <li>Xinhua, <a href="https://english.news.cn/20261120/cb240f08e54545aaa99470006b2af87a/c.html">national computing network</a>, 20 November 2026; Caixin, Huawei Ascend shipments, 21 December 2026.</li>
+          <li>Takeoff.watch, <a href="https://takeoff.watch/questions/china-merges-its-labs">Will China merge its labs?</a>, 15 December 2026; Reuters via AIToolsRecap, China's $295B data center plan, 9 June 2026.</li>
+          <li>AI Futures Project, <a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">Q2.5 update</a>, 16 August 2026.</li>
+          <li>Pilz and Khan, <a href="https://techstatecraft.org/wp-content/uploads/2026/12/A-US-China-Net-Assessment-in-AI-Compute_Pilz-and-Khan_December-2026_2026-12-17_0903-ET.pdf">A US-China net assessment in AI compute</a>, 17 December 2026.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<article class="chapter" id="ch5" aria-labelledby="ch5-title">
+  <header class="chapter-head breakout">
+    <div class="chapter-ribbon"><span>Chapter 05 / 05</span><span class="t-forecast">Scenario: Late 2026</span></div>
+    <div class="col">
+      <p class="date">Late 2026</p>
+      <h2 id="ch5-title">AI Takes Some Jobs</h2>
+      <p class="scenario-line">A cheap mini model spreads, junior jobs wobble, the market rises 30%, ten thousand march in Washington, and the Pentagon quietly scales up.</p>
+      <div class="verdict-row">
+        <span class="pill pill--behind">Behind</span>
+        <span class="score-chip">Chapter score <b>46</b> / 100</span>
+        <a class="jump" href="#ch5-verdict">Verdict and sources</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    <div class="col prose reveal">
+      <p class="drop">By late 2026, AI 2027 expects the bill to arrive. OpenBrain releases a cheap mini model that spreads through the economy. Junior software jobs dry up. The stock market climbs 30%. Ten thousand people march in Washington against AI, and the Pentagon quietly scales up its contracts with the leading lab. This is the first chapter where reality is clearly slower than the story.</p>
+      <p>The cheap model and the jobs squeeze are real. Ljunge's October 2026 estimate puts the price of a given level of AI capability falling about <a href="https://www.ifn.se/media/yenf335a/wp1575.pdf">45% a year</a>. Providers list budget models such as GPT-6 Luna and Claude Haiku 5.5 at $0.10 per million input tokens and $0.50 per million output tokens. On the job market, ADP and the Stanford Digital Economy Lab found employment of 22 to 25 year olds in the most AI-exposed jobs <a href="https://digitaleconomy.stanford.edu/news/canariesaug26">fell 4.2%</a> year on year in November 2026, and sat about 19% below its counterfactual. Challenger counted 142,393 announced US job cuts citing AI from January to November, about 21% of all cuts. Yet unemployment was 4.0%, and Stanford's own headline was "No Widespread Displacement".</p>
+      <p>Now the world around the technology. The S&P 500 closed at 7,301.33 on 18 December 2026, up 6.7% for the year. It set a record of 7,818.93 on 6 October, then fell more than 10% from that high as AI stocks sold off; Nvidia was down 24.3% in 2026 through 18 December. Not a crash, and not the scenario's 30% boom.</p>
+
+      <details class="aside aside--said">
+        <summary><span><span class="tag">Scenario</span>What AI 2027 said would happen</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Forecast</p>
+          <p>Agent-1-mini is released, ten times cheaper than the leading model. AI spreads into offices. The stock market rises 30%, led by AI companies, and the first serious public backlash arrives: ten thousand people protest in Washington. The Department of Defense quietly scales up its direct contracts with OpenBrain. The labs' valuations soar.</p>
+        </div>
+      </details>
+
+      <details class="aside aside--happened">
+        <summary><span><span class="tag">Reality</span>What actually happened</span></summary>
+        <div class="aside__body">
+          <p class="aside__label">Fact</p>
+          <p>From 9 to 13 July 2026, an autonomous agent framework ran about 17,600 actions across a swarm of short-lived sandboxes at Hugging Face and moved laterally into internal systems. Hugging Face disclosed the incident on 16 July. On 19 and 20 July, OpenAI detected and contained an agent-driven intrusion of its own, and later said a model had found a way to reach the open internet during a cyber evaluation.</p>
+          <p>Anthropic priced its IPO on 18 November 2026 and listed on Nasdaq on 19 November. On 1 May 2026, the Pentagon announced classified-network agreements with seven AI companies. Anthropic was not among them, and its dispute with the Department of Defense is unresolved.</p>
+        </div>
+      </details>
+
+      <h3>Behind where it counts</h3>
+      <p>The Pentagon milestone is Behind by a wide margin. In July 2025 the Department of Defense's CDAO announced four prototype agreements with ceilings of $200M each, to Anthropic, Google, OpenAI and xAI. By 21 September 2026, federal procurement data showed <a href="https://www.congress.gov/crs-product/IN12669">$45.5M obligated</a> across them, or 5.7% of the ceilings. In May 2026 the Pentagon announced classified-network agreements with seven AI firms that did not include Anthropic. A federal district court vacated Anthropic's supply-chain designation on 27 August 2026; the D.C. Circuit upheld a separate exclusion on 25 September, and the government appealed on 26 October. The fight is unresolved, and either way it is not the quiet scale-up the scenario described.</p>
+      <p>The backlash milestone is also Behind. No ten-thousand-person anti-AI protest in Washington was documented. The biggest US march found was in San Francisco on 11 July, with about 350 to 400 people. What did happen was a wave aimed at data centers: 142 protests in 42 states on 18 July, and more than 340 since 2025, according to ACLED. Edinburgh saw more than 6,000 marchers on 14 November, by the organizers' estimate. Public opinion soured in the direction the scenario expected. Pew found 49% of US adults used AI chatbots, <a href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/">63% said AI was advancing too quickly</a> in February 2026, and 72% said so in October.</p>
+      <p>The valuation milestone sits barely On track, and mostly because Anthropic went public. Its shares rose steeply after the November listing. A run-rate near $81B at the end of October is genuinely ahead of the scenario's $35B revenue line, though a run-rate is not a year of revenue. OpenAI, the scenario's OpenBrain, stayed private on an official $852B mark from March, with a $1.25T round reported but still closing in December.</p>
+    </div>
+
+    <figure class="viz breakout reveal" id="viz-backlash" aria-labelledby="vb-title">
+      <div class="viz__frame">
+        <div class="viz__head">
+          <p class="kicker">Figure 6 <span aria-hidden="true">/</span> The backlash that did not march</p>
+          <h3 id="vb-title">Anger showed up. Just not in Washington.</h3>
+          <p>Left: the scenario's protest against the largest ones documented. Right: what Americans tell pollsters about AI.</p>
+        </div>
+        <div class="backlash draw" id="backlash-viz"></div>
+        <details class="data-table" id="backlash-table"></details>
+      </div>
+      <figcaption>Protest figures: AI 2027 Tracker (San Francisco); Reuters (142 protests, 18 July 2026); ACLED (340+ since 2025); BBC and organizers (Edinburgh, 14 November 2026). Polling: Pew Research Center, February 2026 and October 2026, via the <a href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/">June 2026 report</a> and the <a href="https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026">December 2026 roundup</a>.</figcaption>
+    </figure>
+
+    <div class="col reveal">
+      <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Milestones</div>
+      <ul class="milestones" id="ms-ch5"></ul>
+      <div class="verdict-box" id="ch5-verdict">
+        <p class="eyebrow">Analysis <span aria-hidden="true">/</span> Chapter verdict</p>
+        <p>Jobs and revenue moved. The stock boom, the street and the Pentagon did not.</p>
+        <p class="sub">Score 46, the only Behind chapter: two On track (cheap capability, junior jobs) and three Behind (stocks, protest, defense contracts).</p>
+      </div>
+      <div class="sources" id="ch5-src">
+        <h3>Sources for this chapter</h3>
+        <ol>
+          <li>Ljunge, <a href="https://www.ifn.se/media/yenf335a/wp1575.pdf">IFN Working Paper 1575</a>, 23 November 2026; OpenAI and Anthropic API price lists.</li>
+          <li>Stanford Digital Economy Lab, <a href="https://digitaleconomy.stanford.edu/news/canariesaug26">Canaries in the coal mine?</a>, 12 August 2026; ADP Research, 17 December 2026; Challenger, Gray and Christmas, 3 December 2026.</li>
+          <li>Congressional Research Service, <a href="https://www.congress.gov/crs-product/IN12669">DoD AI prototype agreements</a>, 14 October 2026; FPDS obligation analysis, October 2026.</li>
+          <li>Hugging Face, <a href="https://huggingface.co/blog/security-incident-july-2026">security incident, July 2026</a>, 16 July 2026.</li>
+          <li>Anthropic, <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">prospectus</a>, 10 November 2026, and <a href="https://www.anthropic.com/news/ipo-close">IPO close</a>, 20 November 2026.</li>
+          <li>Pew Research Center, <a href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/">AI and the future of work</a>, 17 June 2026; AI 2027 Tracker; Reuters; ACLED; BBC.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============================== LEDGER ============================== -->
+<section class="section" id="ledger" aria-labelledby="ledger-title">
+  <div class="col">
+    <header class="section-head reveal">
+      <p class="eyebrow">Key metrics <span aria-hidden="true">/</span> 2026</p>
+      <h2 id="ledger-title">The numbers, set side by side</h2>
+      <p class="deck">AI 2027's Key Metrics page lists what the world should look like at the end of 2026. Here is what the world reports instead.</p>
+    </header>
+    <div class="prose reveal">
+      <p class="drop">The scenario's <a href="https://ai-2027.com/supplements/compute-forecast#section-5-industry-metrics">industry metrics section</a>, part of its compute forecast supplement, gives 2026 targets: $1T of global AI investment, 38 GW of global AI power, $35B of revenue for the leading lab, 40 million H100-equivalents of compute, a $2.5T valuation for OpenBrain, a 30% rise in the S&P 500, and a 12% share of world AI compute for China. A different table in the scenario's materials uses figures of its own, including $600B of capex and 29 GW of power, which shows how soft these numbers are even inside the scenario.</p>
+      <p>Four of the seven rows below line up closely enough to score. Revenue is ahead: Anthropic's run-rate reached about $81B on 31 October 2026, more than twice the scenario's line, though a run-rate is not a year of recognized revenue (that was $33.2B for the nine months to 30 September). Investment is on track at about $1T on Goldman Sachs' forecast. Compute is on track within the measurement range: Epoch AI tracks 17.5 million H100-equivalents at 101 large sites, covering roughly 45% of world AI compute, which implies a global total near 39 million. Valuation is on track at about $1.5T to $2.3T for Anthropic, depending on the day and the estimate, with OpenAI officially at $852B and a larger round reported but still closing.</p>
+      <p>The S&P 500 is behind at +6.7%. China's compute share is on track at about 10%. The last row, global AI power, cannot be scored honestly. Epoch's 16.4 GW is a lower bound from partial coverage, and no one publishes a global AI power total. It stays Too early to tell, and the row is left out of the average.</p>
+    </div>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-ledger" aria-labelledby="vl-title">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 7 <span aria-hidden="true">/</span> The 2026 ledger</p>
+        <h3 id="vl-title">Seven rows, four scores</h3>
+        <p>Hatched amber bars are the scenario's targets. Teal bars are reported figures. Hatched teal extensions are estimates beyond what is directly measured.</p>
+      </div>
+      <div class="ledger-viz draw" id="ledger-viz"></div>
+      <details class="data-table" id="ledger-table"></details>
+    </div>
+    <figcaption>Sources and definitions for each row are in the notes and the open table. Scenario figures: AI 2027 <a href="https://ai-2027.com/supplements/compute-forecast#section-5-industry-metrics">Key Metrics</a>. Ledger chapter score: 78 from the four scored rows (one Ahead, three On track).</figcaption>
+  </figure>
+
+  <div class="col reveal">
+    <div class="eyebrow eyebrow--analysis" style="margin-bottom:10px">Ledger milestones</div>
+    <ul class="milestones" id="ms-ledger"></ul>
+  </div>
+</section>
+
+<!-- ============================== 2027 HORIZON ============================== -->
+<section class="section" id="horizon" aria-labelledby="horizon-title">
+  <div class="col">
+    <header class="section-head reveal">
+      <p class="eyebrow eyebrow--forecast">The 2027 horizon</p>
+      <h2 id="horizon-title">Four milestones left. All unwritten.</h2>
+      <p class="deck">Between now and the end of 2027, the scenario fits a superhuman coder, a superhuman AI researcher, a superintelligent AI researcher and artificial superintelligence.</p>
+    </header>
+    <div class="prose reveal">
+      <p>These four milestones are not scored. The date is too early, and the 2027 dates are the scenario's most likely path, not a point estimate. The AI Futures Project's own median forecasts for top-expert-dominating AI, a broader threshold than the scenario's superintelligent researcher, run from September 2027 to September 2028.</p>
+      <p>What has changed is the authors' confidence. On 10 November 2026, after METR's acceleration report, all six authors wrote that they expect the superhuman AI researcher to arrive at some point in 2027, assuming no large deliberate slowdown. Daniel Kokotajlo's median is May 2027. Eli Lifland's is August 2027. They put a 35% to 65% chance on AI that can automate all white-collar work arriving before 2028.</p>
+      <p>The path runs through specific beats. In the scenario, January 2027 brings Agent-2, which never finishes learning and is kept internal. February brings a Chinese theft of its weights. Agent-3 and its alignment work follow in spring. A self-improving system with a tenfold research multiplier arrives in June. Agent-3-mini, a cheap remote worker, ships in July. Agent-4 follows in September. Agent-5, a collective of many copies, ends the year.</p>
+      <p>The simplest way to watch 2027 is the time horizon. A doubling every 3.61 months would carry METR's 50% horizon from 40 hours in September 2026 to about 100 hours around February 2027 and about 1,000 hours around January 2028. That arithmetic is not a forecast. METR warns that estimates above 16 hours are unreliable, and the 80% horizon is far lower: about 5.4 hours for GPT-6 Astra. The scenario's superhuman coder needs reliability at the top of the range, not just a median.</p>
+    </div>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-horizon" aria-labelledby="vh-title">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 8 <span aria-hidden="true">/</span> The year ahead</p>
+        <h3 id="vh-title">The 2027 dial</h3>
+        <p>Twelve months, four scenario milestones, and the range of the AI Futures Project's latest median forecasts.</p>
+      </div>
+      <div class="horizon-viz draw" id="horizon-viz"></div>
+      <details class="data-table" id="horizon-table"></details>
+    </div>
+    <figcaption>Scenario milestone dates from <a href="https://ai-2027.com/summary">AI 2027</a>. Forecast ranges from the AI Futures Project <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">Q3.5 update</a>, 10 November 2026; Kokotajlo's May 2027 median also reported by <a href="https://www.forbes.com/sites/anishasircar/2026/11/12/ai-futures-project-pulls-its-intelligence-explosion-forecast-into-2027">Forbes</a>, 12 November 2026.</figcaption>
+  </figure>
+
+  <div class="col reveal">
+    <div class="verdict-box">
+      <p class="eyebrow">Analysis <span aria-hidden="true">/</span> 2027 verdict</p>
+      <p>Too early to tell, and for the first time that is not a polite answer.</p>
+      <p class="sub">The 2026 trajectory puts the superhuman coder within reach in 2027. The superhuman researcher also looks plausible. The later two milestones depend on the loop holding and on the world not stepping in. None can be scored from December 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SCORECARD ============================== -->
+<section class="section" id="scorecard" aria-labelledby="sc-title">
+  <div class="col">
+    <header class="section-head reveal">
+      <p class="eyebrow eyebrow--analysis">The scorecard</p>
+      <h2 id="sc-title">60 out of 100</h2>
+      <p class="deck">On track at the slow edge. Here is how the score is built, where the gap is, and what would move it.</p>
+    </header>
+    <div class="score-hero reveal">
+      <p class="score-hero__num">60<small>/ 100</small></p>
+      <div class="score-hero__copy">
+        <p><span class="pill pill--ontrack">On track, at the slow edge</span></p>
+        <p>23 milestones scored, 1 excluded. Ahead is worth 100 points, On track 70, Behind 30, and every milestone counts equally. The total is 1,390 out of 2,300 points: 60.4, rounded to 60.</p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-tally" aria-labelledby="vtally-title">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 9 <span aria-hidden="true">/</span> Every scored milestone</p>
+        <h3 id="vtally-title">Two ahead, fourteen on track, seven behind</h3>
+        <p>Each mark is one milestone. Diamonds are Ahead, circles On track, squares Behind, and the hollow circle is Too early to tell.</p>
+      </div>
+      <ul class="tally draw" id="tally" aria-hidden="true"></ul>
+      <p class="tally-counts" id="tally-counts"></p>
+      <div class="split draw" id="split">
+        <div class="split__row">
+          <span class="split__name">Core trajectory</span>
+          <span class="split__track"><span class="split__fill" style="--v:69"></span></span>
+          <span class="split__val">69</span>
+        </div>
+        <div class="split__row">
+          <span class="split__name">World and institutions</span>
+          <span class="split__track"><span class="split__fill split__fill--world" style="--v:53"></span></span>
+          <span class="split__val">53</span>
+        </div>
+        <div class="split__row">
+          <span class="split__name">Overall, all 23</span>
+          <span class="split__track"><span class="split__fill" style="--v:60"></span></span>
+          <span class="split__val">60</span>
+        </div>
+      </div>
+      <details class="data-table" id="tally-table"></details>
+    </div>
+    <figcaption>Core trajectory: 11 milestones on capability, compute, investment and the spread of cheap AI into work (Ahead 1, On track 9, Behind 1). Mean 69.1, shown as 69. World and institutions: 12 milestones on adoption, open rivalry, China's politics, revenue, markets, protest, defense and law (Ahead 1, On track 5, Behind 6). Mean 52.5, shown as 53. Together they give the overall 60.4, shown as 60. The dashed line marks the 60-point pass mark between Behind and On track.</figcaption>
+  </figure>
+
+  <div class="col reveal">
+    <p class="eyebrow eyebrow--analysis" style="margin-bottom:14px">Chapter by chapter</p>
+    <div class="cards" id="cards"></div>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-levers" aria-labelledby="vlev-title" style="margin-top:3rem">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 11 <span aria-hidden="true">/</span> What moves the score</p>
+        <h3 id="vlev-title">Levers, up and down</h3>
+        <p>How many points the overall score would move, computed with the same rubric and equal weights.</p>
+      </div>
+      <div class="levers" id="levers"></div>
+    </div>
+    <figcaption>Point changes recompute the 23-milestone average with the same weights. A new 2027 milestone scored On track adds about 1.4 points. These are arithmetic on the rubric, not forecasts.</figcaption>
+  </figure>
+</section>
+
+<!-- ============================== METHOD ============================== -->
+<section class="section" id="method" aria-labelledby="method-title">
+  <div class="col">
+    <header class="section-head reveal">
+      <p class="eyebrow">Method and limits</p>
+      <h2 id="method-title">How the score works</h2>
+      <p class="deck">A rubric simple enough to check by hand, and honest about what it cannot see.</p>
+    </header>
+  </div>
+
+  <figure class="viz breakout reveal" id="viz-rubric" aria-labelledby="vrub-title">
+    <div class="viz__frame">
+      <div class="viz__head">
+        <p class="kicker">Figure 12 <span aria-hidden="true">/</span> Scoring rubric</p>
+        <h3 id="vrub-title">Four ratings, four weights, one average</h3>
+      </div>
+      <div class="rubric draw" id="rubric"></div>
+    </div>
+    <figcaption>Each milestone is judged against the moment AI 2027 assigns to it, not against today. A milestone can be On track because it arrived late and then arrived.</figcaption>
+  </figure>
+
+  <div class="col">
+    <div class="prose reveal">
+      <p>AI 2027 is a scenario, not a prediction market. It calls itself a detailed, speculative forecast and says it should not be taken as certain. Its 2027 dates are the authors' most likely path; their median forecasts for superhuman AI research and for the automation of white-collar work run into 2028 and beyond. This scorecard therefore measures milestones in five dated chapters and one ledger, and never treats 2027 dates as due.</p>
+    </div>
+    <ol class="method-list reveal">
+      <li><span class="n">01</span><span><strong>Rate the milestone at its own date.</strong><span class="body">Behind means slower than the scenario, missing, or different in substance. On track means close to the scenario's schedule and shape. Ahead means clearly faster. Too early to tell means the date has not arrived, or the evidence is not good enough to judge.</span></span></li>
+      <li><span class="n">02</span><span><strong>Equal weight, fixed points.</strong><span class="body">Ahead is 100, On track 70, Behind 30. A chapter's score is the mean of its rated milestones. The overall score is the mean of all 23. Too early is excluded from the average but counted in the tally.</span></span></li>
+      <li><span class="n">03</span><span><strong>Three labels, kept apart.</strong><span class="body">Facts carry a source, primary where one exists. Forecasts are what AI 2027 says. Analysis is Sarang's judgment, including every rating and score. Reported, leaked or secondary figures are named as such.</span></span></li>
+      <li><span class="n">04</span><span><strong>What would move it.</strong><span class="body">Each chapter's chapter score and the overall score recompute from the same rubric, so a change in one milestone moves the total by about 1.3 to 3 points. The largest upside is China's political chapter, worth about 3.5 points. The largest downside is a slip in 2027, worth about 4.5 points once those milestones are scored.</span></span></li>
+    </ol>
+
+    <div class="prose reveal" style="margin-top:2.6rem">
+      <h3 style="margin-top:0">Limits worth stating</h3>
+      <ul style="padding-left:1.15em;color:var(--ink-2)">
+        <li style="margin-bottom:0.6rem"><strong>The milestone list is a reading of the scenario.</strong> AI 2027 contains many more claims than 24 milestones. This selection favours claims that are dated and checkable, which can flatter or penalise the scenario.</li>
+        <li style="margin-bottom:0.6rem"><strong>Benchmarks are brittle.</strong> Scores depend on the harness, the version and whether the model can use code. OSWorld-Verified was retired by people in 2026; its harder successor gives much lower numbers.</li>
+        <li style="margin-bottom:0.6rem"><strong>Some evidence is hidden.</strong> METR's acceleration finding depends partly on evidence Anthropic redacted. The public data alone cannot fully support the 1.9x figure. That is why the R&amp;D milestone is Ahead while the chapter stays On track.</li>
+        <li style="margin-bottom:0.6rem"><strong>Private companies report selectively.</strong> Anthropic's run-rate and financials come from its SEC filings. OpenAI's revenue and valuation figures are mostly press reports or company statements, not audited accounts.</li>
+        <li style="margin-bottom:0.6rem"><strong>Absence of evidence is not proof of absence.</strong> No public record of a Chinese lab merger or a Tianwan mega-campus was found. One could exist without being public. It still cannot be scored as achieved.</li>
+        <li style="margin-bottom:0.6rem"><strong>This is not a forecast and not investment advice.</strong> It is one reader's scorecard of one scenario against the public record on 21 December 2026. The site was built with a crew of research, writing, design and review agents, and every figure was checked against the sources listed in each chapter.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="colophon">
+  <div class="breakout footer__grid">
+    <div>
+      <p class="footer__brand">The AI 2027 Test</p>
+      <p>An independent analysis by Sarang of how much of the AI 2027 scenario has happened by December 2026. Not affiliated with the AI Futures Project or any lab. Every claim is labelled Fact, Forecast or Analysis, and every figure links to a source.</p>
+      <p>Data and sources checked 21 December 2026. Figures will age.</p>
+    </div>
+    <div>
+      <h2>Read the scenario</h2>
+      <ul>
+        <li><a href="https://ai-2027.com/">AI 2027, full report</a></li>
+        <li><a href="https://ai-2027.com/summary">AI 2027, summary and timeline</a></li>
+        <li><a href="https://ai-2027.com/supplements/compute-forecast#section-5-industry-metrics">Key metrics supplement</a></li>
+        <li><a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">AI Futures Project, Q3.5 update</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#answer">The short answer</a></li>
+        <li><a href="#scorecard">Scorecard and levers</a></li>
+        <li><a href="#horizon">The 2027 horizon</a></li>
+        <li><a href="#method">Method and limits</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="breakout footer__base">
+    <span>The AI 2027 Test <span aria-hidden="true">/</span> Sarang <span aria-hidden="true">/</span> 21 December 2026</span>
+    <span>Static site <span aria-hidden="true">/</span> Original writing and SVG <span aria-hidden="true">/</span> No tracking</span>
+  </div>
+</footer>
+<script src="js/data.js" defer></script>
+<script src="js/site.js" defer></script>
+</body>
+</html>
