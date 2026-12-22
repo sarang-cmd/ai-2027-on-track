@@ -1,0 +1,19 @@
+arXiv submission metadata (suggested)
+======================================
+
+Title: How on Track Is the World to AI 2027? A Sourced Milestone Audit of the AI 2027 Scenario Against the Public Record, December 2026
+
+Author: Sarang Batra (Independent researcher)
+
+Date: December 2026
+
+Primary category: cs.CY (Computers and Society)
+Secondary category: cs.AI (Artificial Intelligence)
+Cross-list suggestions: none
+
+Comments: 17 pages, 4 tables, 39 numbered references. Companion site, data and interactive milestone table: https://sarang-cmd.github.io/ai-2027-on-track/
+
+Keywords: AI forecasting; scenario analysis; AI 2027; capability evaluation; compute; AI governance; China; technology policy
+
+Abstract:
+In April 2025 the AI Futures Project published AI 2027, a detailed scenario in which superhuman artificial intelligence arrives by the end of 2027. This paper asks a narrower, checkable question: as of 21 December 2026, how much of the scenario has happened? We codify 24 dated milestones from the scenario's 2025 and 2026 chapters and its key metrics ledger, and rate each one Ahead, On track, Behind, or Too early to tell, using public evidence and a fixed rubric of 100, 70 and 30 points with equal weights. Twenty-three milestones are scored. The overall rating is 60 out of 100 (60.4 before rounding): 2 Ahead, 14 On track, 7 Behind and 1 Too early to tell. The five chapter scores are 57, 57, 80, 54 and 46, and the key metrics ledger scores 78. A grouping of 11 capability and compute milestones rates 69, while 12 milestones on institutions, markets, defence and Chinese politics rate 53. The paper argues that the core of the scenario is on track and the world around it is behind. We report sensitivity arithmetic, discuss the limits of the evidence, including redacted acceleration evidence and press-reported private figures, and list what to watch in 2027. Four milestones dated 2027 remain unscored.
