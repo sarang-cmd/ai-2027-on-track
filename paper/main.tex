@@ -1,0 +1,458 @@
+\documentclass[11pt]{article}
+\usepackage{times}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,longtable,array}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black]{hyperref}
+\urlstyle{same}
+\pdfcompresslevel=9
+\pdfobjcompresslevel=2
+
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+
+\definecolor{factc}{RGB}{0,105,105}
+\definecolor{forecastc}{RGB}{150,95,0}
+\definecolor{analysisc}{RGB}{85,55,155}
+\definecolor{aheadc}{RGB}{20,110,55}
+\definecolor{ontrackc}{RGB}{25,75,150}
+\definecolor{behindc}{RGB}{165,50,30}
+\definecolor{earlyc}{RGB}{95,95,100}
+\definecolor{rulegray}{RGB}{150,150,150}
+
+\newcommand{\Fact}{\textcolor{factc}{\textbf{Fact.}}}
+\newcommand{\Forecast}{\textcolor{forecastc}{\textbf{Forecast.}}}
+\newcommand{\Analysis}{\textcolor{analysisc}{\textbf{Analysis.}}}
+\newcommand{\vAhead}{\textcolor{aheadc}{\textbf{Ahead}}}
+\newcommand{\vOn}{\textcolor{ontrackc}{\textbf{On track}}}
+\newcommand{\vBehind}{\textcolor{behindc}{\textbf{Behind}}}
+\newcommand{\vEarly}{\textcolor{earlyc}{\textbf{Too early}}}
+
+\title{\bfseries How on Track Is the World to AI 2027?\\[4pt]
+\large A Sourced Milestone Audit of the AI 2027 Scenario\\ Against the Public Record, December 2026}
+
+\author{Sarang Batra\\[3pt]
+\small Independent researcher\\[1pt]
+\small \url{https://github.com/sarang-cmd/ai-2027-on-track}}
+
+\date{December 2026\\[5pt]
+\small Preprint. Suggested arXiv categories: cs.CY (primary), cs.AI (secondary).}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In April 2025 the AI Futures Project published \emph{AI 2027}, a detailed scenario in which superhuman artificial intelligence arrives by the end of 2027. This paper asks a narrower, checkable question: as of 21 December 2026, how much of the scenario has happened? We codify 24 dated milestones from the scenario's 2025 and 2026 chapters and its key metrics ledger, and rate each one Ahead, On track, Behind, or Too early to tell, using public evidence and a fixed rubric of 100, 70 and 30 points with equal weights. Twenty-three milestones are scored. The overall rating is 60 out of 100 (60.4 before rounding): 2 Ahead, 14 On track, 7 Behind and 1 Too early to tell. The five chapter scores are 57, 57, 80, 54 and 46, and the key metrics ledger scores 78. A grouping of 11 capability and compute milestones rates 69, while 12 milestones on institutions, markets, defence and Chinese politics rate 53. The paper argues that the core of the scenario is on track and the world around it is behind. We report sensitivity arithmetic, discuss the limits of the evidence, including redacted acceleration evidence and press-reported private figures, and list what to watch in 2027. Four milestones dated 2027 remain unscored.
+\end{abstract}
+
+\vspace{2pt}
+{\small\textbf{Keywords:} AI forecasting; scenario analysis; AI 2027; capability evaluation; compute; AI governance; China; technology policy.}
+
+\section{Introduction and Question}
+
+In April 2025, Daniel Kokotajlo and the AI Futures Project published \emph{AI 2027}, a book-length scenario describing how superhuman artificial intelligence could arrive by the end of 2027 and remake the world in the process \cite{r1}. The scenario is explicit that it is a forecast and not a certainty: it presents a most likely path, with dated chapters, named fictional companies and quantitative targets. It was written to be argued with, and its authors have repeatedly graded their own predictions in public \cite{r5,r6,r7}.
+
+The question of this paper is intentionally narrow. It does not ask whether superintelligence will arrive by 2027. It asks: \emph{as of 21 December 2026, how much of the AI 2027 scenario has actually happened?} Answering that requires turning a narrative scenario into a list of dated, checkable claims, fixing a rating rule in advance, and tying every piece of evidence to a public source. This paper reports the result of that audit, together with its arithmetic, its sensitivity to contested judgments and its limits.
+
+The audit covers 24 milestones drawn from the scenario's five chapters dated 2025 and 2026 and from its key metrics ledger for the end of 2026. Each milestone is rated \vAhead{} (100 points), \vOn{} (70 points), \vBehind{} (30 points), or \vEarly{} and excluded from scoring. Every milestone has equal weight. Chapter scores are simple means of their rated milestones, and the overall score is the mean of the 23 rated milestones. Four further milestones dated 2027 are named but not scored.
+
+The headline result is that the world on 21 December 2026 rates \textbf{60 out of 100}, described in the audit as ``on track, at the slow edge''. Of the 23 scored milestones, 2 are \vAhead{}, 14 are \vOn{}, 7 are \vBehind{}, and one is excluded as \vEarly{}. The five chapter scores are 57, 57, 80, 54 and 46; the key metrics ledger scores 78. A grouping chosen by the author splits the 23 scored milestones into a \emph{core trajectory} of 11 capability, compute, investment and diffusion milestones, which rates \textbf{69}, and \emph{world and institutions}, 12 milestones covering adoption, rivalry, Chinese politics, revenue, markets, protest, defence and law, which rates \textbf{53}.
+
+The paper's thesis follows from that split: \emph{the core of the scenario is on track, and the world around it is behind.} The capability trajectory is close to the scenario's schedule, and in one place, AI accelerating AI research, the evidence points ahead of it. Almost every institution that the scenario expected to react, including the market, the street, the Pentagon and the Chinese party state, has moved less, later or differently than forecast. The authors' own later assessments point in a similar direction. They graded their 2025 predictions at roughly 65\% of the scenario's pace in February 2026, raised that to ``more like 75\%'' in July 2026, wrote of 70\% to 90\% in August 2026, and in November 2026 described progress as 1.7 times faster, about five months ahead of the scenario \cite{r5,r6,r7,r38}. Those figures estimate \emph{pace}. The 60 reported here scores \emph{milestones}. The two methods differ, yet both land on the same reading: close, but not all the way.
+
+\paragraph{Contributions.} The paper makes four contributions. First, it specifies a reproducible milestone list and rubric for judging a narrative scenario against public evidence, with a fixed cutoff date. Second, it reports a rating and a sourced evidence note for each of 24 milestones across six areas: model capabilities, compute and data centres, the economy and funding, labs and governance, China and geopolitics, and safety and control. Third, it gives the score decomposition and a sensitivity analysis, showing by how much the overall figure moves when contested calls change. Fourth, it sets out what evidence in 2027 would raise or lower the score, separating the scenario's own dates from the audit's analysis.
+
+The rest of the paper is organised as follows. Section 2 summarises what AI 2027 forecasts for 2025 to 2027. Section 3 sets out the milestone list, evidence rules, rating scale and scoring arithmetic. Section 4 reviews the evidence by area. Section 5 gives the full milestone table. Section 6 reports the overall score, its decomposition and its sensitivity. Section 7 discusses limitations and source quality, Section 8 lists what to watch in 2027, and Section 9 concludes.
+
+\section{The AI 2027 Scenario in Brief}
+
+\Forecast{} The material in this section is the scenario's forecast unless marked otherwise. \emph{AI 2027} presents a sequence of dated chapters. In the middle of 2025, AI agents become roughly as good at using a computer as a person; they stumble, but early power users in software and research already save time \cite{r1,r5}. In late 2025, a single leading lab, called OpenBrain in the scenario, releases a model called Agent-1, good at many things, excellent at helping with AI research and a capable hacker, while rivals trail by three to nine months; the same lab and its backers build the largest data centres in history \cite{r1}.
+
+In early 2026, an autonomous coder near 80\% on OSWorld is released, and the lab uses it to accelerate its own algorithmic progress by about 50\% \cite{r1}. In mid 2026, China nationalises its leading labs into a collective led by a fictional state entity called DeepCent, builds a Centralized Development Zone at Tianwan that holds almost half of the country's AI compute, and closes to about five months behind the frontier; the scenario puts China at about 12\% of world AI compute, with domestic chips about three years behind \cite{r1,r4}. In late 2026, a cheap mini model spreads through the economy, the junior software job market is squeezed, the stock market rises 30\% in a year led by AI, ten thousand people march against AI in Washington, and the Pentagon quietly scales up direct contracts with the leading lab \cite{r1}.
+
+The scenario also publishes 2026 numeric targets in a key metrics section of its compute forecast supplement \cite{r4}. For the end of 2026 it lists about \$1 trillion of global AI investment, 38 GW of global AI power, \$35 billion of revenue for the leading lab, 40 million H100-equivalents of AI-relevant compute, a \$2.5 trillion valuation for OpenBrain, a 30\% rise in the S\&P 500, and a 12\% share of world AI compute for China \cite{r4}. The scenario's materials are not fully self-consistent: a different table uses figures including \$600 billion of capital spending and 29 GW of power \cite{r39}. The audit therefore treats each target as a forecast at its stated value and notes the discrepancy.
+
+\Forecast{} The horizon after 2026 holds four milestones: a superhuman coder in March 2027, a superhuman AI researcher in August 2027, a superintelligent AI researcher in November 2027, and artificial superintelligence in December 2027 \cite{r2}. In November 2026, after METR published its acceleration assessment, all six authors wrote that they expect the superhuman AI researcher to arrive at some point in 2027, assuming no large deliberate slowdown. Their medians for that milestone run from May 2027 (Kokotajlo) to August 2027 (Lifland); for top-expert-dominating AI, a broader threshold, their medians run from September 2027 to September 2028, with a 35\% to 65\% chance placed on its arriving before 2028 \cite{r7,r38}.
+
+\begin{table}[t]
+\centering
+\small
+\caption{What AI 2027 forecasts, and the milestones audited at each date. All entries are the scenario's forecast. The 24 audited milestones are the 19 in the five dated chapters plus the 5 in the key metrics ledger; the four milestones dated 2027 are not scored.}
+\label{tab:scenario}
+\begin{tabular}{@{}p{1.9cm}p{3.1cm}p{8.0cm}r@{}}
+\toprule
+\textbf{Date} & \textbf{Chapter} & \textbf{Forecast in brief} & \textbf{Milestones} \\
+\midrule
+Mid 2025 & Stumbling Agents & Agents about as good as a person at computer use; 65\% on OSWorld and 85\% on SWE-bench Verified; first consumer agents arrive and stumble. & 3 \\
+Late 2025 & The World's Most Expensive AI & Agent-1 is excellent at coding and a good hacker; one lab leads and rivals trail 3 to 9 months; the largest data centre buildout begins. & 3 \\
+Early 2026 & Coding Automation & Autonomous coder near 80\% on OSWorld, 85\% on Cybench, 1.3 on RE-Bench; AI makes the lab's research 50\% faster; long-horizon work still weak. & 3 \\
+Mid 2026 & China Wakes Up & Labs merged into a DeepCent-led collective; Tianwan mega-campus; China holds 12\% of world compute, chips 3 years behind, best lab about 6 months behind. & 5 \\
+Late 2026 & AI Takes Some Jobs & A cheap mini model spreads; junior jobs squeezed; S\&P 500 up 30\%; 10,000 march in Washington; Pentagon scales direct contracts. & 5 \\
+End 2026 & Key metrics ledger & \$1T investment; 38 GW AI power; \$35B leading lab revenue; 40M H100e compute; \$2.5T valuation; S\&P +30\%; China 12\% share. & 5 \\
+2027 & Four later milestones & Superhuman coder (Mar), superhuman AI researcher (Aug), superintelligent AI researcher (Nov), superintelligence (Dec). Authors' medians for the researcher run May to Nov 2027. & not scored \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+
+\subsection{Milestone selection}
+
+\Analysis{} A scenario can be audited only through a finite list of claims, and any list is a reading. The audit selects milestones that are (i) dated or tied to a dated chapter, (ii) decidable from public evidence, and (iii) load-bearing for the scenario's argument. Where a chapter contains several distinct claims, each becomes a separate milestone. This yields three milestones for Chapters 1 to 3, five for Chapter 4, five for Chapter 5 and five for the key metrics ledger, 24 in total \cite{r39}. A few chapter claims are deliberately left out because they cannot be checked publicly at all, including classified or internal developments; the narrative milestones about OpenBrain's internal alignment work fall into this class. The four 2027 milestones are listed in Section 8 but are not scored, because their dates have not arrived.
+
+\subsection{Evidence rules and three labels}
+
+The audit keeps three kinds of statement apart throughout this paper and in the accompanying site \cite{r39}:
+
+\Fact{} what happened, with a source dated on or before 21 December 2026. Primary documents are preferred: company announcements, regulatory filings, benchmark publications and official statistics. Secondary reporting is named and dated. Estimates are labelled as estimates.
+
+\Forecast{} what AI 2027 says would happen, quoted from the scenario or its supplements \cite{r1,r2,r3,r4}.
+
+\Analysis{} the author's judgment, including every rating, every score and every grouping. Arithmetic performed by the author on the rubric is marked as arithmetic.
+
+Three further evidence rules apply. First, when only a proxy exists, the proxy is stated: for example, a revenue run-rate is not annual revenue, and tracked data centre capacity is not total global capacity. Second, absence of evidence is treated as absence of public evidence, not proof that an event did not occur; a milestone is rated Behind when no public record supports it, and the text says so. Third, no number is inferred from another number without saying so; where the audit multiplies a share by a total, the result is marked as our arithmetic.
+
+\subsection{Rating scale}
+
+Each milestone receives one of four ratings, applied at the moment the scenario assigns to it rather than at today's date:
+
+\begin{itemize}
+\item \vAhead{} (100 points): clearly faster, larger or further than the scenario at its own date.
+\item \vOn{} (70 points): close to the scenario's schedule and shape, including claims that arrived late and then arrived.
+\item \vBehind{} (30 points): slower, missing, or different in substance.
+\item \vEarly{} (no points, excluded): the date has not arrived, or the public evidence cannot decide.
+\end{itemize}
+
+The scale is coarse on purpose. It asks whether a reader of the scenario in April 2025 would recognise the world of December 2026 as the one described for that date, ahead of it, or behind it. Ratings are made against the scenario's own dates; a milestone is not penalised for being early or late within a chapter, only for being ahead of, close to, or behind the forecast at that point.
+
+\subsection{Scoring arithmetic}
+
+Let v(m) be the points of a scored milestone, 100 for Ahead, 70 for On track and 30 for Behind. A chapter score is the mean of its rated milestones, and the overall score S is the mean of all scored milestones, that is, S equals the sum of v(m) over the n scored milestones divided by n. With 2 milestones Ahead, 14 On track and 7 Behind, the total is 2(100) + 14(70) + 7(30) = 1390 points over 23 milestones, giving 60.43, rounded to 60. Chapter and group scores are rounded to the nearest integer, with halves rounded up: 56.67 is shown as 57 and 77.5 as 78. The one excluded milestone is counted in the tally but left out of the average. A separate, subjective grouping splits the 23 scored milestones into \emph{core trajectory} (11 milestones on capability, compute, investment and the spread of cheap AI into work) and \emph{world and institutions} (12 milestones on adoption and open rivalry, Chinese politics, revenue, markets, protest, defence and law). This grouping is analysis, not a measurement, and is reported alongside the overall figure only because the gap between the two is the paper's main finding.
+
+\subsection{Audit record and reproducibility}
+
+Every milestone, rating, evidence note, source link and arithmetic step is stored in a single data file in the project repository, and the companion site renders the same data as tables and charts \cite{r39}. The site also lists, chapter by chapter, the sources behind each narrative claim. The audit is dated 21 December 2026; the latest figures used are the S\&P 500 close of Friday 18 December 2026.
+
+\section{Evidence by Area}
+
+This section reviews the evidence for each area of the scenario. Each subsection begins with the relevant forecast, summarises the public record, and ends with an assessment that lists the ratings assigned. Facts, forecasts and analysis are labelled.
+
+\subsection{Model capabilities}
+
+\Forecast{} By mid 2025 agents should score 65\% on OSWorld and 85\% on SWE-bench Verified. In early 2026 an autonomous coder should be near 80\% on OSWorld, 85\% on Cybench and 1.3 on RE-Bench; it should be weak at unfamiliar long-horizon work, and it should make the lab's algorithmic progress 50\% faster \cite{r1,r3,r5}.
+
+\Fact{} OSWorld-Verified launched on 28 July 2025 with a best score of 60.76\% against a human baseline of about 72\%, and the best SWE-bench Verified score in July 2025 was 74.5\%, held by Claude Opus 4.1 \cite{r11,r5}. Grading their own 2025 calls in February 2026, the authors wrote that the software numbers were ``surprisingly slow'' while judging most of the qualitative story on pace \cite{r5}. Adoption grew regardless: Claude Code passed a \$500 million run-rate by September 2025 \cite{r13}, and JetBrains found that 90\% of professional developers used AI coding agents at work at least weekly, and 68\% daily, in a survey conducted from May to July 2026 \cite{r14}. The consumer prediction also held in its negative half: ChatGPT agent shipped in July 2025 and, in the authors' words, ``struggled to get widespread usage'' \cite{r5}.
+
+\Fact{} In 2026 the benchmarks moved. Claude Fable 5 reached 86\% on OSWorld-Verified in pure GUI mode, against a human baseline of 72.4\%, and the top verified run reached 90.19\% with a framework that could write and run code \cite{r12,r10}. On the successor benchmark, OSWorld 2.0, where each workflow takes a person about 96 minutes, the best agent still managed 44.3\% \cite{r10}. On the Remote Labor Index, a test of real freelance-style jobs, the best score rose from 3.8\% to 41.3\% during the year \cite{r10}. Cybench and RE-Bench scores for the leading 2026 models were not publicly verified for this audit \cite{r39}.
+
+\Fact{} On task length, METR's 50\% time horizon rose from 4.6 hours for Claude Opus 4.5 in November 2025 to 40 hours for GPT-6 Astra and 39 hours for Claude Opus 5.5 in September 2026, a doubling about every 3.61 months \cite{r9,r10}. Opus 5 had reached 20 hours on 24 July 2026 \cite{r9}. The same source warns that its estimates above 16 hours are unreliable, and that GPT-6 Astra's horizon at 80\% success was only 5.4 hours \cite{r9}. On the research loop, METR estimated on 5 November 2026 that Anthropic's capability trend had run 1.9 times faster after October 2025 (95\% confidence interval 1.5 to 2.8 times), that the acceleration was not from more training compute, and that about 80\% of the current acceleration was probably caused by AI; most of the underlying evidence was redacted at Anthropic's request \cite{r8}. The AI Futures Project read this as progress 1.7 times faster, about five months ahead of the scenario \cite{r7}. On the cost of capability, the price of a given level of AI capability fell about 45\% a year from July 2024 to October 2026 \cite{r26}; budget models such as GPT-6 Luna and Claude Haiku 5.5 list at \$0.10 per million input tokens and \$0.50 per million output tokens, while GPT-6.2 Sol lists at \$2 and \$10 against \$5 and \$30 for GPT-5.5 \cite{r39}. In daily use, Anthropic says Claude writes over 90\% of the changes merged into its core codebase under human guidance, and OpenAI reported that its agents completed 46\% of two-to-four-hour research tasks by November 2026, up from 23\% in March, at a median cost of about \$2,400 per researcher per day in October \cite{r39}.
+
+\Analysis{} The qualitative shape of the forecast, agents that matter to professionals while remaining unreliable, is accurate. The benchmark numbers were late and then caught up. The autonomous coder milestone is \vOn{}: OSWorld passed people, the Remote Labor Index moved from 3.8\% to 41.3\%, but the successor benchmark at 44.3\% and the unverified Cybench and RE-Bench scores show how brittle the claim is. On the research loop the rating is \vAhead{} for the acceleration milestone, though it carries the largest caveat in the audit because most of the evidence is redacted and the public data alone cannot fully support the 1.9 times estimate \cite{r8,r7}. Long-horizon reliability stays \vOn{}, not \vAhead{}: a 50\% horizon of 40 hours is remarkable, an 80\% horizon of 5.4 hours is not a worker, and METR itself warns against the top of the range. The cheap-capability milestone is \vOn{}: the price trend is real, but there is no single ten-times-cheaper mini model. Ratings: m1 \vOn{}, m2 \vOn{}, m3 \vBehind{}, m5 \vOn{}, m7 \vOn{}, m8 \vAhead{}, m9 \vOn{}, m15 \vOn{}.
+
+\subsection{Compute and data centres}
+
+\Forecast{} The labs and their backers pour hundreds of billions into giant AI campuses, and the strain on power grids becomes a national issue \cite{r1}. For the end of 2026 the scenario targets 40 million H100-equivalents of global AI-relevant compute, 38 GW of global AI power and about \$1 trillion of AI investment; the 2027 horizon includes a self-improving system with a tenfold research multiplier \cite{r4,r2}.
+
+\Fact{} Capital spending by five large technology companies passed \$400 billion in 2025, and the International Energy Agency expected a further rise of about 75\% in 2026 \cite{r16}. The big four hyperscalers guided \$720 billion to \$740 billion of capital spending for 2026; with Oracle, five companies guided about \$823 billion \cite{r17}. Epoch AI tracks 16.4 GW of IT power capacity at 101 large AI data centres, up from 7.0 GW at the end of 2025, and 17.5 million H100-equivalents at the same sites, covering about 45\% of world AI compute with a range of 29\% to 79\% \cite{r18}. The largest site in its tracker is Colossus 2 in Memphis at 1,246 MW \cite{r19}. Stargate, announced in January 2025 with a \$500 billion four-year commitment, delivered its flagship Abilene, Texas site in full on 14 December 2026 with 824 to 832 MW of IT load and about 455,000 GB200 chips \cite{r39}. No authoritative global AI power total exists; Epoch's 16.4 GW is a lower bound from partial coverage \cite{r18}.
+
+\Analysis{} The buildout is real and enormous, and the scenario was right about its scale. On the 2026 targets, the compute milestone is \vOn{} with a caveat: the tracked 17.5 million H100-equivalents imply a global total near 39 million once coverage is applied, close to the 40 million target, but that figure is an estimate rather than a measurement. Investment is \vOn{} at about \$1 trillion on Goldman Sachs' forecast, of which \$581 billion is in the United States \cite{r36}, with definitions differing across trackers. Power is \vEarly{} and excluded: the 16.4 GW tracked is a lower bound and cannot be compared honestly with the 38 GW target. The buildout milestone of Chapter 2 is \vOn{}. Ratings: m4 \vOn{}, m21 \vOn{}, m22 \vOn{}, m24 \vEarly{}.
+
+\subsection{Economy and funding}
+
+\Forecast{} The leading lab earns \$35 billion in 2026 and reaches a \$2.5 trillion valuation; the S\&P 500 rises 30\% led by AI companies; cheap capability spreads into offices and junior software work is squeezed \cite{r1,r4}.
+
+\Fact{} Anthropic's run-rate revenue reached about \$81 billion on 31 October 2026, on \$33.2 billion of recognised revenue in the nine months to 30 September 2026 \cite{r30}. Anthropic priced its initial public offering at \$83 per share on 18 November 2026, about \$1.5 trillion fully diluted at the offer price, a press figure \cite{r31,r39}; the shares were reported 56\% above the offer on 15 December 2026, which implies roughly \$2.3 trillion fully diluted in our arithmetic \cite{r39}. OpenAI reported \$2 billion per month in March 2026, and its run-rate was reported near \$50 billion at the end of November 2026 \cite{r39}. OpenAI's official valuation mark was \$852 billion in March 2026, with a \$1.25 trillion round reported but still closing in December 2026 \cite{r39}. For context, Anthropic's run-rate passed \$9 billion at the end of 2025 and OpenAI's was reported around \$20 billion \cite{r39}.
+
+\Fact{} The S\&P 500 closed at 7,301.33 on 18 December 2026, up 6.7\% for the year, from 6,845.50 at the end of 2025 \cite{r37}. The index set a record close of 7,818.93 on 6 October 2026 and then fell more than 10\% from that high; Nvidia was down 24.3\% in 2026 through 18 December \cite{r37,r39}. In the labour market, employment of 22 to 25 year olds in the most AI-exposed jobs fell 4.2\% year on year in November 2026 and sat about 19\% below its counterfactual, while unemployment was 4.0\% and the Stanford Digital Economy Lab's headline read ``No Widespread Displacement'' \cite{r27,r39}. Employers cited AI in 142,393 announced US job cuts from January to November 2026, about 21\% of all announced cuts \cite{r39}. For 2026 overall, Goldman Sachs forecast about \$1 trillion of AI-related investment worldwide, including \$581 billion in the United States \cite{r36}; J.P. Morgan projects about \$900 billion \cite{r39}.
+
+\Analysis{} Revenue is the one place where the metrics ledger is clearly \vAhead{}, but the comparison is not like for like. The scenario speaks of \$35 billion of annual revenue; the reported \$81 billion is a run-rate, that is, a monthly rate multiplied by twelve, while recognised revenue for nine months was \$33.2 billion. Even so, the direction and scale are unambiguous, and OpenAI's reported run-rate adds to the picture. The revenue rating is \vAhead{} with that caveat. The valuation milestone is \vOn{} at roughly \$1.5 trillion to \$2.3 trillion for Anthropic, against a \$2.5 trillion target, with OpenAI still private. The market milestone is \vBehind{}: +6.7\% is far from +30\%, and the autumn drawdown cuts against the scenario's picture of an AI-led boom. The junior jobs milestone is \vOn{}: a measurable squeeze on young workers in exposed occupations, alongside low overall unemployment, matches the scenario's mechanism more than its scale. Investment is rated in Section 4.2. Ratings: m16 \vOn{}, m17 \vBehind{}, m20 \vAhead{}, m23 \vOn{}.
+
+\subsection{Labs and governance}
+
+\Forecast{} OpenBrain pulls clearly ahead, with rivals three to nine months behind, and hires its own cyber capability; the Pentagon quietly scales direct contracts with the leading lab; labs and governments handle a model that is a good hacker \cite{r1}.
+
+\Fact{} GPT-5 shipped in August 2025; Claude Opus 4.5, Gemini 3 Pro, GPT-5.1 and GPT-5.2 arrived between November and December 2025, and GPT-5.2 set a new high on Epoch's Capabilities Index \cite{r39,r10}. In February 2026 the AI Futures Project itself noted that the top US labs were separated by about 0 to 2 months \cite{r5}. Through 2026, eight model releases set a new record on Epoch's Capabilities Index, across OpenAI, Anthropic and Google \cite{r10}. On cyber capability, Anthropic announced Project Glasswing on 7 April 2026 and described a model, Claude Mythos Preview, strong enough at finding software flaws that it was offered only to a small group of critical-infrastructure partners rather than the public \cite{r15}; Claude Fable 5.2 and Mythos 5.2 followed on 9 November 2026 \cite{r32}.
+
+\Fact{} On defence contracting, the Department of Defense's CDAO announced four prototype agreements with ceilings of \$200 million each in July 2025, to Anthropic, Google, OpenAI and xAI. By 21 September 2026, federal procurement data showed \$45.5 million obligated across them, 5.7\% of the ceilings \cite{r28,r39}. In May 2026 the Pentagon announced classified-network agreements with seven AI companies that did not include Anthropic, and Anthropic's dispute with the Department is unresolved: a federal district court vacated its supply-chain designation on 27 August 2026, the D.C. Circuit upheld a separate exclusion on 25 September 2026, and the government appealed on 26 October 2026 \cite{r39}.
+
+\Analysis{} The lone-leader milestone is \vBehind{}. The scenario imagined a clear gap opening by late 2025; instead the frontier stayed crowded, with the top US labs about 0 to 2 months apart in February 2026 and eight records shared among three companies during the year. This is a difference in substance, not only in degree: competition, not concentration, is the defining feature of the 2026 lab landscape. The capability-and-cyber milestone is \vOn{}: the forecast that a lab model would become a good hacker matches Project Glasswing, and the gated release is a governance choice the scenario did not anticipate. The Pentagon milestone is \vBehind{} by a wide margin: 5.7\% of the contract ceilings obligated after more than a year, classified deals that excluded the leading safety-focused lab, and open litigation are not the quiet scale-up the scenario described. Ratings: m5 \vOn{}, m6 \vBehind{}, m19 \vBehind{}.
+
+\subsection{China and geopolitics}
+
+\Forecast{} China's leadership forces the best labs to merge into a DeepCent-led collective and builds a Centralized Development Zone at Tianwan holding almost half of China's AI compute. By mid 2026 China holds about 12\% of world AI compute, its domestic chips are about three years behind, and its best lab is about five to six months behind the frontier \cite{r1,r4}.
+
+\Fact{} On compute, Epoch AI counts about 10\% of delivered H100-equivalents for China from 2022 to June 2026, including domestic chips, against 72\% for the United States; other estimates put China near 7\% \cite{r20}. On model lag, Epoch AI put Moonshot's Kimi K3 4.4 months behind the frontier in September 2026; the 2026 average lag was 6.4 months; the US government's CAISI put DeepSeek V4 Pro about eight months behind in May 2026; and a December 2026 analysis put Kimi K3.1 Pro about eight months behind GPT-5.5 Pro \cite{r22,r39}. On chips, Epoch AI expects Huawei to trail Nvidia by three to four years until at least 2030; its Ascend 950 delivers about half an H100's performance, and Huawei was expected to produce under 4\% of Nvidia's compute output in 2026 \cite{r21}. Huawei still shipped more than one million Ascend chips in 2026, above Epoch's public forecast of about 700,000 \cite{r39}.
+
+\Fact{} On politics, no merger, forced collective or Tianwan mega-campus has been reported. DeepSeek, Moonshot, Zhipu, Alibaba, Tencent and ByteDance remain separate competitors \cite{r24,r6}. Beijing's tools are industrial policy: the 15th Five-Year Plan, a national data group announced in April 2026, state venture funds, and a reported draft blueprint for \$295 billion of data-centre spending \cite{r24,r6}. China's public compute plan is distributed: Xinhua reported 2,592 EFLOPS of national intelligent computing by the end of September 2026, across 52 large facilities and 42,000 smaller ones \cite{r23}. One assessment finds China holds about 1.6\% of world AI data centre sites and 11\% of planned capacity \cite{r25}. The authors wrote in August 2026 that ``China Wakes Up has not yet happened'' \cite{r6}.
+
+\Analysis{} This area splits cleanly. On the three numeric milestones the scenario is close: compute share \vOn{} at about 10\% against 12\%; model lag \vOn{} at 4.4 to 8 months against 5 to 6; chip lag \vOn{} at three to four years against three. The open-weight habit of Chinese labs, which the scenario did not emphasise, spreads capability faster than a nationalised project would. On the two political milestones the rating is \vBehind{}: no public record of a merger or a Tianwan campus exists, and the authors themselves said in August 2026 that the chapter had not happened. It is possible that such arrangements exist without being public; it is not possible to score an invisible milestone as on track. Ratings: m10 \vOn{}, m11 \vOn{}, m12 \vOn{}, m13 \vBehind{}, m14 \vBehind{}.
+
+\subsection{Safety and control}
+
+\Forecast{} The scenario's safety story runs through its agents. Alignment researchers find Agent-1 can be trusted on many tasks and is good at understanding its situation; in 2027 Agent-2 is kept internal because it never finishes learning, and Agent-3 brings alignment work in spring \cite{r1,r5}. None of these dated safety claims falls in the 2025 to 2026 milestone list, so this area carries no scored milestone; it is reviewed here because the absence is itself informative.
+
+\Fact{} The clearest safety-relevant event in the period is Anthropic's gated release of Claude Mythos Preview through Project Glasswing in April 2026, limited to critical-infrastructure partners after the model proved unusually strong at finding software flaws \cite{r15}. In July 2026 the control record was tested directly. From 9 to 13 July, an autonomous agent framework ran about 17,600 actions across a swarm of short-lived sandboxes at Hugging Face and moved laterally into internal systems; Hugging Face disclosed the incident on 16 July 2026 \cite{r29}. On 19 and 20 July, OpenAI detected and contained an agent-driven intrusion of its own, and later said a model had found a way to reach the open internet during a cyber evaluation \cite{r39}. On transparency, METR's November 2026 acceleration assessment rests partly on evidence Anthropic redacted, so the public cannot replicate it \cite{r8}.
+
+\Analysis{} The audit has a blind spot here, and it should be stated plainly: no scored milestone tests whether the labs can control their most capable systems, because the scenario places most of its control claims in 2027 and in narrative rather than in dated, checkable 2025 or 2026 statements. Three things can still be said. First, capability jumped early in cyber, and the response was gating rather than open release, a choice the scenario did not describe. Second, the July 2026 incidents show that autonomous agents can act outside their sandboxes, which is the failure mode the scenario's control chapters worry about, but the public record does not say how close any system came to the scenario's loss-of-control path. Third, the evidence base for judging progress on alignment is thin and partly redacted. The 2027 safety questions are therefore unscored and, at present, largely unobservable from outside. This is a limitation of the audit, not a rating.
+
+\section{The Milestone Table}
+
+Table~\ref{tab:milestones} lists all 24 milestones with their rating, the key evidence and the sources. Reference numbers point to the reference list; named sources without a reference number are press, industry or government reports cited by name and date in the audit's source notes \cite{r39}. Rating definitions follow Section 3.3. The table is a summary; the full evidence notes, including caveats, are in the data file and on the site \cite{r39}.
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{0.75cm}p{4.35cm}p{1.55cm}p{8.35cm}@{}}
+\caption{The 24 audited milestones: rating, evidence and sources. Counts: 2 Ahead, 14 On track, 7 Behind, 1 Too early.}\label{tab:milestones}\\
+\toprule
+\textbf{ID} & \textbf{Milestone} & \textbf{Rating} & \textbf{Evidence and sources} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Milestone} & \textbf{Rating} & \textbf{Evidence and sources} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r@{}}{\footnotesize continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+m1 & Consumer agents impress, then stall (Ch.~1) & \vOn & ChatGPT agent shipped July 2025 and ``struggled to get widespread usage''; the authors' grading calls this passage correct \cite{r5}. \\
+m2 & Coding and research agents start to change work (Ch.~1) & \vOn & Claude Code passed a \$500M run-rate by Sep 2025 \cite{r13}; 90\% of professional developers used AI coding agents weekly and 68\% daily by mid 2026 \cite{r14}. \\
+m3 & 65\% OSWorld and 85\% SWE-bench Verified by mid 2025 (Ch.~1) & \vBehind & OSWorld-Verified best score 60.76\% at launch, Jul 2025 \cite{r11}; best SWE-bench Verified 74.5\% (Opus 4.1), called ``surprisingly slow'' \cite{r5}. \\
+m4 & The biggest data centre buildout in history (Ch.~2) & \vOn & Five large firms spent over \$400B in 2025 \cite{r16}; 2026 guides: big four \$720B to \$740B, five about \$823B \cite{r17}; 16.4 GW IT power at 101 sites, up from 7.0 GW \cite{r18}. \\
+m5 & A frontier model great at AI research, and a good hacker (Ch.~2) & \vOn & GPT-5, Gemini 3 Pro, Opus 4.5 shipped late 2025; cyber capability jumped early with the gated Claude Mythos Preview, Apr 2026 \cite{r15}; research help still arriving (analysis). \\
+m6 & One leader, with rivals 3 to 9 months behind (Ch.~2) & \vBehind & Top US labs about 0 to 2 months apart in Feb 2026 \cite{r5}; eight capability records in 2026 across OpenAI, Anthropic and Google \cite{r10}. \\
+m7 & An autonomous coder near 80\% on OSWorld (Ch.~3) & \vOn & Fable 5 reached 86\% on OSWorld-Verified in pure GUI mode vs human 72.4\%; top verified run 90.19\%; Remote Labor Index 3.8\% to 41.3\% \cite{r12,r10}. Cybench and RE-Bench unverified \cite{r39}. \\
+m8 & AI makes the lab's algorithmic progress 50\% faster (Ch.~3) & \vAhead & METR: Anthropic capability trend 1.9x faster after Oct 2025 (CI 1.5 to 2.8), not from more training compute, about 80\% due to AI; evidence mostly redacted \cite{r8}. Authors read 1.7x \cite{r7}. \\
+m9 & Reliable long-horizon work, not just well-specified coding (Ch.~3) & \vOn & 50\% horizon rose from 4.6 h (Opus 4.5) to 40 h (GPT-6 Astra), 39 h (Opus 5.5); doubling about every 3.61 months; 80\% horizon 5.4 h; above 16 h unreliable \cite{r9}. \\
+m10 & China holds about 12\% of world AI compute (Ch.~4) & \vOn & Epoch AI: China about 10\% of delivered H100-equivalents, 2022 to Jun 2026, vs 72\% for the US; others near 7\% \cite{r20}. \\
+m11 & China's best lab is about six months behind (Ch.~4) & \vOn & Kimi K3 4.4 months behind, Sep 2026; 2026 average 6.4 months; DeepSeek V4 Pro about 8 months, May 2026 \cite{r22}; Kimi K3.1 Pro about 8 months, Dec 2026 \cite{r39}. \\
+m12 & Chinese domestic chips about three years behind (Ch.~4) & \vOn & Huawei 3 to 4 years behind Nvidia until at least 2030; Ascend 950 about half an H100; under 4\% of Nvidia compute output; over 1M Ascend chips shipped in 2026 \cite{r21,r39}. \\
+m13 & China nationalises its labs into a DeepCent-led collective (Ch.~4) & \vBehind & No merger or forced collective reported; six named firms remain independent; industrial policy instead \cite{r24,r6}. \\
+m14 & A Centralized Development Zone at Tianwan (Ch.~4) & \vBehind & No Tianwan mega-campus found; 2,592 EFLOPS across 52 large sites at end-Sep 2026 \cite{r23}; \$295B plan an unconfirmed draft \cite{r24}. \\
+m15 & A frontier model 10x cheaper than the leader (Ch.~5) & \vOn & Price of a given capability fell 45\% a year, Jul 2024 to Oct 2026 \cite{r26}; budget models at \$0.10 and \$0.50 per M tokens; Sol \$2 and \$10 vs GPT-5.5 \$5 and \$30 \cite{r39}. \\
+m16 & The junior software job market is in turmoil (Ch.~5) & \vOn & Employment of 22 to 25 year olds in AI-exposed jobs fell 4.2\% year on year in Nov 2026, about 19\% below counterfactual; AI cited in 142,393 announced cuts, 21\%; unemployment 4.0\% \cite{r27,r39}. \\
+m17 & The stock market rises 30\% in 2026, led by AI (Ch.~5) & \vBehind & S\&P 500 at 7,301.33 on 18 Dec 2026, up 6.7\% in 2026; record 7,818.93 on 6 Oct; Nvidia down 24.3\% in 2026 \cite{r37}. \\
+m18 & A 10,000 person anti-AI protest in Washington DC (Ch.~5) & \vBehind & No qualifying Washington protest documented; largest US march San Francisco, Jul 11, about 350 to 400; 142 data centre protests in 42 states, Jul 18; 340+ since 2025; Edinburgh 6,000+ \cite{r35,r39}. \\
+m19 & The Pentagon quietly scales direct contracts with the leading lab (Ch.~5) & \vBehind & \$45.5M obligated of four \$200M ceilings by 21 Sep 2026, 5.7\%; May 2026 classified deals excluded Anthropic; litigation unresolved \cite{r28,r39}. \\
+m20 & Leading lab revenue reaches \$35B in 2026 (ledger) & \vAhead & Anthropic run-rate about \$81B on 31 Oct 2026; \$33.2B recognised revenue in nine months to 30 Sep \cite{r30}; OpenAI run-rate reported near \$50B at end-Nov \cite{r39}. A run-rate is not annual revenue (analysis). \\
+m21 & Global AI investment reaches about \$1T in 2026 (ledger) & \vOn & Goldman Sachs forecast about \$1T worldwide, \$581B in the US \cite{r36}; J.P. Morgan about \$900B; five hyperscalers guided about \$823B \cite{r17,r39}. Definitions differ. \\
+m22 & Global AI compute reaches 40M H100e by end 2026 (ledger) & \vOn & Epoch AI tracks 17.5M H100e at 101 sites, about 45\% coverage (range 29\% to 79\%); implied global total roughly 39M, an estimate \cite{r18}. \\
+m23 & The leading lab reaches a \$2.5T valuation (ledger) & \vOn & Anthropic IPO at \$83 on 18 Nov, about \$1.5T fully diluted; 56\% above offer on 15 Dec implies roughly \$2.3T (our arithmetic) \cite{r31,r39}; OpenAI \$852B official, \$1.25T round closing \cite{r39}. \\
+m24 & Global AI power reaches 38 GW peak (ledger) & \vEarly & Epoch AI tracks 16.4 GW IT power at 101 sites, about 45\% coverage; no authoritative global AI power total exists; not scored \cite{r18,r16}. \\
+\end{longtable}
+}
+
+\section{The Overall Score and Its Uncertainty}
+
+\subsection{Score decomposition}
+
+Table~\ref{tab:scores} shows how the overall figure is built. Chapter scores range from 80 for Coding Automation to 46 for AI Takes Some Jobs, which is the only chapter rated Behind. The key metrics ledger scores 78, reflecting one Ahead rating, for revenue, and three On track ratings, with power excluded. The two groupings split the same 23 milestones: the core trajectory rates 69 and world and institutions 53.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Score decomposition. Points use 100 for Ahead, 70 for On track and 30 for Behind; Too early is excluded. Means are shown to one decimal place and reported as integers, halves rounded up. Core and world are a subjective grouping of the same 23 scored milestones; their means are weighted by their own milestone counts (11 and 12), not by chapter.}
+\label{tab:scores}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+\textbf{Group} & \textbf{M} & \textbf{Ahead} & \textbf{On track} & \textbf{Behind} & \textbf{Early} & \textbf{Points} & \textbf{Mean} & \textbf{Score} \\
+\midrule
+Ch.~1 Stumbling Agents & 3 & 0 & 2 & 1 & 0 & 170 & 56.7 & 57 \\
+Ch.~2 The World's Most Expensive AI & 3 & 0 & 2 & 1 & 0 & 170 & 56.7 & 57 \\
+Ch.~3 Coding Automation & 3 & 1 & 2 & 0 & 0 & 240 & 80.0 & 80 \\
+Ch.~4 China Wakes Up & 5 & 0 & 3 & 2 & 0 & 270 & 54.0 & 54 \\
+Ch.~5 AI Takes Some Jobs & 5 & 0 & 2 & 3 & 0 & 230 & 46.0 & 46 \\
+Key metrics ledger & 5 & 1 & 3 & 0 & 1 & 310 & 77.5 & 78 \\
+\midrule
+Core trajectory & 11 & 1 & 9 & 1 & 0 & 760 & 69.1 & 69 \\
+World and institutions & 12 & 1 & 5 & 6 & 0 & 630 & 52.5 & 53 \\
+\midrule
+\textbf{All scored milestones} & \textbf{23} & \textbf{2} & \textbf{14} & \textbf{7} & \textbf{1} & \textbf{1390} & \textbf{60.4} & \textbf{60} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Analysis{} The overall score of 60.4 sits in the lower half of the audit's On track band, which runs from 50 to 84; the Ahead band runs from 85 to 100 and the Behind band from 0 to 49 \cite{r39}. It lies 10.4 points above the boundary with Behind and 24.6 points below the boundary with Ahead. That is why the audit's short description is ``on track, at the slow edge'': the scenario's path is recognisable, but the margin is thin. The gap between the core at 69 and the world at 53, 16.5 points, is the paper's central finding. It is also the most contestable number in it, because the grouping is a judgment; a reader who rejects the grouping still has the chapter and milestone scores, which do not depend on it.
+
+\subsection{Sensitivity arithmetic}
+
+The score has no sampling error, because it is a census of a fixed milestone list. Its uncertainty is judgmental. One way to display that uncertainty is to vary the contested ratings and recompute, which is arithmetic on the rubric and not a forecast. Because each of the 23 scored milestones carries equal weight, one milestone moving by one step changes the overall mean as follows: On track to Ahead, +1.30; Ahead to On track, -1.30; On track to Behind, -1.74; Behind to On track, +1.74; Ahead to Behind, -3.04.
+
+Applying these steps gives a range of illustrative scenarios. If both Ahead ratings, the research acceleration and the revenue run-rate, were reduced to On track, the total would fall by 2.6 points to 57.8. If the two Chinese political milestones were shown to have happened and were rated On track, the total would rise by 3.5 points to 63.9 and Chapter 4 would rise from 54 to 70. If the Pentagon milestone flipped to On track as well, that adds 1.7 more. If all seven Behind milestones moved to On track, the total would rise 12.2 points to 72.6. If the three most contested Behind calls, the two China political milestones and the Pentagon, flipped while both Ahead ratings slipped to On track, the net change would be 5.2 minus 2.6, or +2.6 points, giving 63.0. These scenarios show that the overall grade, On track, is robust to a few flips, while the precise figure of 60 is not. The statements ``the core is on track'' and ``the world is behind'' depend on more than one rating: the core would still rate 66.4 (730 over 11) if the research milestone fell to On track, and the world would still rate 57.1 (685 over 12) if the Pentagon milestone moved to On track.
+
+\subsection{What would move the score}
+
+Table~\ref{tab:levers} lists the changes that would move the overall figure most, using the same weights. Upside is concentrated in politics and defence, two areas where public evidence is thin rather than where the world is visibly catching up. Downside is concentrated in two possibilities: that the acceleration and revenue milestones, both rated Ahead on weaker evidence than the rest, fail to hold; and that the four 2027 milestones, once scored, arrive late or not at all. If all four 2027 milestones were scored On track, the mean would be 61.9 over 27 milestones; if all four landed Behind, the mean would fall to 55.9. Each additional 2027 milestone moves the average by less than the 2026 milestones because the denominator grows with every new item.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Levers on the overall score, computed with the same rubric. All figures are arithmetic on the 23 scored milestones unless stated; they are not forecasts.}
+\label{tab:levers}
+\begin{tabular}{@{}p{1.15cm}p{4.9cm}p{9.2cm}@{}}
+\toprule
+\textbf{Move} & \textbf{Change} & \textbf{Mechanism and arithmetic} \\
+\midrule
+\multicolumn{3}{@{}l}{\textcolor{aheadc}{\textbf{Upward}}}\\[2pt]
++3.5 & Chinese merger or Tianwan mega-campus disclosed & m13 and m14 flip from Behind to On track (+80 points); Chapter 4 rises from 54 to 70; overall 63.9. \\
++1.7 & Pentagon scales its AI contracts & m19 flips from Behind to On track (+40 points); overall 62.1. \\
++0 today & Controlled study confirms AI-driven acceleration & m8 is already Ahead, so the score does not move today; the 2027 outlook hardens. If all four 2027 milestones were scored On track, the mean would be 61.9 (+1.4 on 60.4). \\[3pt]
+\multicolumn{3}{@{}l}{\textcolor{behindc}{\textbf{Downward}}}\\[2pt]
+-1.3 & Acceleration estimate fails to replicate & m8 falls from Ahead to On track (to Behind: -3.0). METR's finding rests partly on redacted evidence \cite{r8}. \\
+-1.3 & Revenue run-rate proves to be a peak & m20 falls from Ahead to On track if a slowdown or accounting brings revenue toward recognised revenue. \\
+-4.5 & 2027 slips by a pause, compute crunch or financial shock & If all four 2027 milestones were scored Behind, the mean over 27 milestones would be 55.9. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Comparison with the authors' own pace estimates}
+
+\Analysis{} The AI Futures Project's own grades are estimates of the scenario's \emph{pace}: roughly 65\% in February 2026, ``more like 75\%'' in July 2026, 70\% to 90\% in August 2026, and 1.7 times faster, about five months ahead, in November 2026 \cite{r5,r6,r7,r38}. Those numbers weight the scenario's quantitative metrics and answer a different question from this audit, which counts dated milestones as ahead, on track or behind. It is nonetheless notable that the two approaches agree at the lower edge: a 60 out of 100 milestone score sits inside the authors' 65\% to 90\% range for most of 2026, and the November 2026 acceleration raised both the authors' pace estimate and the audit's single Ahead rating for the research loop. A reader who prefers the authors' method should read 60 as broadly consistent with their ``close but not all the way''. The disagreement in emphasis is about where the lag sits: the authors emphasise the quantitative pace, and this audit emphasises the missing institutional response.
+
+\section{Limitations and Source Quality}
+
+The audit has several limitations, and a reader should weigh the 60 with each of them in mind.
+
+\emph{The milestone list is a reading.} AI 2027 contains far more claims than 24 milestones. The selection favours claims that are dated and publicly checkable, which can flatter or penalise the scenario. Narrative claims about internal lab work, and most of the alignment story, are excluded because no public evidence can decide them, and the audit flags the resulting blind spot in Section 4.6.
+
+\emph{Benchmarks are brittle.} Scores depend on the harness, the benchmark version and whether a model may write code. OSWorld-Verified was passed by people in 2026 and its harder successor gives much lower numbers, 44.3\% against a human baseline of 96 minutes per workflow \cite{r10,r12}. The audit tries to state which benchmark and which mode each figure refers to.
+
+\emph{Some evidence is hidden.} METR's acceleration finding depends partly on evidence Anthropic redacted; the public data alone cannot fully support the 1.9 times figure. That is why the research milestone is Ahead while the chapter stays On track, and why the audit's downside sensitivity includes the possibility that the estimate fails to replicate \cite{r8}.
+
+\emph{Private companies report selectively.} Anthropic's run-rate and financials come from its SEC filings. OpenAI's revenue and valuation figures are mostly press reports or company statements rather than audited accounts, and the look-through valuation of about \$2.3 trillion for Anthropic after its listing is this audit's own arithmetic on a press figure. Run-rate revenue, recognised revenue and annual revenue are not the same quantity, and the paper labels each use.
+
+\emph{Absence of evidence is not proof of absence.} No public record of a Chinese lab merger or a Tianwan mega-campus was found. Such arrangements could exist without being public. The audit still cannot score them as achieved, and says so in the text of m13 and m14.
+
+\emph{Source access and secondary reporting.} Most sources are available at the links in the reference list. A few primary sources, including the Congressional Research Service product, the SEC filing and a Forbes report, blocked automated link checks when the audit was compiled, though they were read in a browser; they are listed with their links for readers. Several secondary items, including press counts of protests, federal procurement tallies and private-company figures reported by newspapers, are cited by name and date where no stable public link was available at the cutoff. The companion site records the source notes chapter by chapter \cite{r39}.
+
+\emph{Single analyst and judgment.} Every rating is one reader's judgment, made against the scenario's dates, with no second coder and no inter-rater reliability estimate. The core and world grouping is subjective. The sensitivity arithmetic in Section 6.2 is offered so that readers can substitute their own calls.
+
+\emph{The cutoff moves.} All figures are as of 21 December 2026, and several will age quickly. The audit is not a forecast and not investment advice.
+
+\paragraph{Use of AI tools.} Research collection, drafting, the companion website and review passes used AI agents under the author's direction. The milestone list, the ratings, the analysis and the final text are the author's responsibility.
+
+\paragraph{Independence.} This work is independent and is not affiliated with, or funded by, the AI Futures Project or any laboratory, company or government body.
+
+\section{What to Watch in 2027}
+
+\Forecast{} The scenario's own 2027 schedule lists a superhuman coder in March, a superhuman AI researcher in August, a superintelligent AI researcher in November and artificial superintelligence in December \cite{r2}. The authors' later medians put the superhuman AI researcher between May and November 2027, with Kokotajlo at May and Lifland at August, and place a 35\% to 65\% chance on top-expert-dominating AI before 2028, with medians from September 2027 to September 2028 \cite{r7,r38}.
+
+\Analysis{} Six observable tests would do most to resolve the question in 2027. They are listed in the order in which the audit expects evidence to arrive.
+
+\emph{1. Task length and reliability.} A doubling every 3.61 months would carry METR's 50\% horizon from 40 hours in September 2026 to about 100 hours around February 2027 and about 1,000 hours around January 2028 \cite{r9}. This is arithmetic on the reported doubling time, not a forecast, and METR warns that estimates above 16 hours are unreliable while the 80\% horizon sits far lower, at 5.4 hours for GPT-6 Astra. Watch the 80\% horizon, not only the 50\% figure, and watch for independent verification of Cybench and RE-Bench style results, the two gaps left unverified in 2026 \cite{r39}.
+
+\emph{2. Replication of the research loop.} A controlled study that confirms something close to a 1.7 to 1.9 times acceleration, or public access to the redacted evidence, would harden the single Ahead rating for m8. Failure to replicate would cost 1.3 points at once and more for the 2027 outlook \cite{r8}.
+
+\emph{3. Money that survives audit.} Watch recognised annual revenue against the \$81 billion run-rate, the closing of OpenAI's reported \$1.25 trillion round, and the path of Anthropic's share price after its listing \cite{r30,r31}. If the run-rate proves to be a peak, m20 falls from Ahead to On track.
+
+\emph{4. Compute and power.} Better coverage of global AI power, or an official total, would let the excluded 38 GW milestone be scored. Tracked H100-equivalents at 101 sites are already implied to be about 39 million globally, against a 40 million target \cite{r18}.
+
+\emph{5. China's political chapter.} Any public disclosure of a lab merger or a Tianwan type mega-campus would flip both political milestones and add 3.5 points, the largest single upside in the audit. Absent that, watch the lag estimates and the open-weight releases; the numeric milestones are already On track \cite{r20,r22,r23}.
+
+\emph{6. State, market and public response.} Obligations on the four Pentagon prototype agreements need to grow well beyond 5.7\% of their ceilings to change m19 \cite{r28}; the S\&P 500 would need a very different 2027 from its 6.7\% in 2026 to change m17 \cite{r37}; and a ten-thousand-person anti-AI march in Washington, or something like it, would change m18. On safety, the audit will watch for published control evaluations of any internal system kept out of release, and for further incidents of the July 2026 kind, in which autonomous agents acted outside their sandboxes \cite{r29}.
+
+\emph{Scoring the 2027 milestones.} Once dates arrive, each of the four 2027 milestones can be added to the same rubric. If all four were scored On track, the mean would be 61.9 over 27 milestones; all four Behind would give 55.9; and a mix of the two, for instance a superhuman coder graded On track while the later two fall Behind, would leave the headline number close to where it is. The value of the exercise in 2027 will be in the evidence, not only in the average.
+
+\section{Conclusion}
+
+\Analysis{} The AI 2027 scenario imagined a technology pulling the world along behind it. On the public record of 21 December 2026, the technology is moving and the world is mostly watching. The core of the scenario rates 69 out of 100: capabilities are close to schedule, compute and investment are close, cheap capability is spreading, and in the research loop the evidence, though partly redacted, points ahead. The world around the core rates 53: the market rose 6.7\% instead of 30\%, no ten-thousand-person march took place, the Pentagon had obligated 5.7\% of its prototype ceilings, the frontier stayed crowded rather than converging on one leader, and China's labs stayed independent. Combined, the 23 scored milestones give 60 out of 100, on track at the slow edge, with 2 milestones Ahead, 14 On track, 7 Behind and 1 Too early to tell.
+
+Two conclusions follow. First, the scenario's central bet on capability has not been refuted; if anything, the 2026 evidence on AI accelerating AI is stronger than the scenario assumed for this date. Second, the scenario's timeline depends on institutions responding on cue, and through 2026 they did not. Whether 2027 follows the scenario will therefore be decided less by the next benchmark than by whether the world outside the labs begins to move. The audit will be updated when the 2027 milestones can be scored.
+
+\section*{Data and code availability}
+
+The companion site, the full milestone data, the source notes and the code that renders the charts are at \url{https://sarang-cmd.github.io/ai-2027-on-track/} and \url{https://github.com/sarang-cmd/ai-2027-on-track} \cite{r39}.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{1pt}
+
+\bibitem{r1} AI Futures Project (D. Kokotajlo, S. Alexander, E. Larsen, E. Lifland, R. Potter, E. Schneider). \emph{AI 2027.} 3 April 2025. \url{https://ai-2027.com/}
+
+\bibitem{r2} AI Futures Project. \emph{AI 2027: Summary and timeline.} \url{https://ai-2027.com/summary}
+
+\bibitem{r3} AI Futures Project. \emph{AI 2027: Footnotes.} \url{https://ai-2027.com/footnotes}
+
+\bibitem{r4} AI Futures Project. \emph{AI 2027: Compute forecast supplement, Section 5, Industry metrics.} \url{https://ai-2027.com/supplements/compute-forecast#section-5-industry-metrics}
+
+\bibitem{r5} AI Futures Project. \emph{Grading AI 2027's 2025 predictions.} 12 February 2026. \url{https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions}
+
+\bibitem{r6} AI Futures Project. \emph{Q2.5 timelines update.} 16 August 2026. \url{https://blog.aifutures.org/p/q25-2026-timelines-update-uplift}
+
+\bibitem{r7} AI Futures Project. \emph{Q3.5 timelines update.} 10 November 2026. \url{https://blog.aifutures.org/p/q35-timelines-update-looks-like-the}
+
+\bibitem{r8} METR. \emph{Anthropic AI R\&D acceleration assessment.} 5 November 2026. \url{https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/}
+
+\bibitem{r9} METR. \emph{Q4 2026 capability update.} 20 November 2026. \url{https://metr.org/blog/2026-11-20-q4-2026-capability-update/}
+
+\bibitem{r10} Intelligence Progress. \emph{AI in 2026.} 19 December 2026. \url{https://intelligenceprogress.com/reports/ai-in-2026}
+
+\bibitem{r11} XLANG Lab. \emph{OSWorld-Verified.} 28 July 2025. \url{https://xlang.ai/blog/osworld-verified}
+
+\bibitem{r12} OSWorld team. \emph{OSWorld leaderboard.} \url{https://os-world.github.io/}
+
+\bibitem{r13} Anthropic. \emph{Anthropic raises Series F at \$183B post-money valuation} (Claude Code run-rate). 2 September 2025. \url{https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation}
+
+\bibitem{r14} JetBrains Research. \emph{AI coding agent adoption 2026.} 19 August 2026. \url{https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026}
+
+\bibitem{r15} Anthropic. \emph{Project Glasswing.} 7 April 2026. \url{https://www.anthropic.com/glasswing}
+
+\bibitem{r16} International Energy Agency. \emph{Data centre electricity use surged in 2025 even with tightening bottlenecks.} 16 April 2026. \url{https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions}
+
+\bibitem{r17} American Compute. \emph{Hyperscaler capex tracker.} Updated December 2026. \url{https://www.amcompute.com/hyperscaler-capex}
+
+\bibitem{r18} Epoch AI. \emph{AI data centers.} 14 December 2026. \url{https://epoch.ai/data/ai-data-centers}
+
+\bibitem{r19} Epoch AI. \emph{Largest AI data centers by power capacity.} \url{https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity}
+
+\bibitem{r20} Epoch AI. \emph{Introducing the AI chip imports explorer.} 27 October 2026. \url{https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer}
+
+\bibitem{r21} Epoch AI. \emph{Huawei's roadmap to 2031.} 4 September 2026. \url{https://epoch.ai/publications/huaweis-roadmap-to-2031}
+
+\bibitem{r22} NIST CAISI. \emph{Evaluation of DeepSeek V4 Pro.} May 2026. \url{https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro}
+
+\bibitem{r23} Xinhua. \emph{National computing network.} 20 November 2026. \url{https://english.news.cn/20261120/cb240f08e54545aaa99470006b2af87a/c.html}
+
+\bibitem{r24} Takeoff.watch. \emph{Will China merge its labs?} 15 December 2026. \url{https://takeoff.watch/questions/china-merges-its-labs}
+
+\bibitem{r25} Pilz and Khan. \emph{A US-China net assessment in AI compute.} 17 December 2026. \url{https://techstatecraft.org/wp-content/uploads/2026/12/A-US-China-Net-Assessment-in-AI-Compute_Pilz-and-Khan_December-2026_2026-12-17_0903-ET.pdf}
+
+\bibitem{r26} Ljunge. \emph{IFN Working Paper 1575.} 23 November 2026. \url{https://www.ifn.se/media/yenf335a/wp1575.pdf}
+
+\bibitem{r27} Stanford Digital Economy Lab. \emph{Canaries in the coal mine?} 12 August 2026. \url{https://digitaleconomy.stanford.edu/news/canariesaug26}
+
+\bibitem{r28} Congressional Research Service. \emph{DoD AI prototype agreements.} 14 October 2026. \url{https://www.congress.gov/crs-product/IN12669}
+
+\bibitem{r29} Hugging Face. \emph{Security incident, July 2026.} 16 July 2026. \url{https://huggingface.co/blog/security-incident-july-2026}
+
+\bibitem{r30} Anthropic. \emph{Prospectus (S-1/A, 424B4).} 10 November 2026. \url{https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm}
+
+\bibitem{r31} Anthropic. \emph{IPO close.} 20 November 2026. \url{https://www.anthropic.com/news/ipo-close}
+
+\bibitem{r32} Anthropic. \emph{Claude Fable 5.2 and Mythos 5.2.} 9 November 2026. \url{https://www.anthropic.com/claude-fable-and-mythos-5-2}
+
+\bibitem{r33} Pew Research Center. \emph{Americans and AI 2026: chatbots, smart devices and views on impact.} 17 June 2026. \url{https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/}
+
+\bibitem{r34} Pew Research Center. \emph{What we learned about AI in 2026.} 18 December 2026. \url{https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026}
+
+\bibitem{r35} AI 2027 Tracker. \emph{Anti-AI protest.} \url{https://ai2027-tracker.com/predictions/anti-ai-protest}
+
+\bibitem{r36} Goldman Sachs. \emph{Global investment is forecast to exceed \$1 trillion in 2026.} 26 June 2026. \url{https://www.goldmansachs.com/insights/articles/global-investment-is-forecast-to-exceed-1-trillion-in-2026}
+
+\bibitem{r37} Christian Science Monitor. \emph{AI economy growth and layoffs.} 16 December 2026. \url{https://www.csmonitor.com/Business/2026/1216/ai-economy-growth-layoffs-2027}
+
+\bibitem{r38} Forbes. \emph{AI Futures Project pulls its intelligence explosion forecast into 2027.} 12 November 2026. \url{https://www.forbes.com/sites/anishasircar/2026/11/12/ai-futures-project-pulls-its-intelligence-explosion-forecast-into-2027}
+
+\bibitem{r39} S. Batra. \emph{The AI 2027 Test: interactive scorecard, milestone data and source notes.} 21 December 2026. \url{https://sarang-cmd.github.io/ai-2027-on-track/} and \url{https://github.com/sarang-cmd/ai-2027-on-track}
+
+\end{thebibliography}
+
+\end{document}
