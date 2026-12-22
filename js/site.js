@@ -198,8 +198,10 @@
         for (var k = 0; k < slots[s].length; k++) { if (!(lo > slots[s][k][1] + 10 || hi < slots[s][k][0] - 10)) { ok = false; break; } }
         if (ok) { slots[s].push([lo, hi]); placedSlot = s; break; }
       }
+      var gapL = i > 0 ? x - X(re[i - 1].d) : 40, gapR = i < re.length - 1 ? X(re[i + 1].d) - x : 40;
+      var hitR = Math.max(5, Math.min(14, gapL / 2 - 0.5, gapR / 2 - 0.5));
       out += '<g class="tl-node" data-line="re" data-t="' + th.toFixed(4) + '">' +
-        '<circle cx="' + x.toFixed(1) + '" cy="' + yRE + '" r="14" fill="transparent" data-ev="re" data-i="' + i + '" style="cursor:pointer"></circle>' +
+        '<circle cx="' + x.toFixed(1) + '" cy="' + yRE + '" r="' + hitR.toFixed(1) + '" fill="transparent" data-ev="re" data-i="' + i + '" style="cursor:pointer"></circle>' +
         '<circle class="tl-dot-re" cx="' + x.toFixed(1) + '" cy="' + yRE + '" r="5"></circle>';
       if (placedSlot >= 0) out += '<text class="tl-label" x="' + cx.toFixed(1) + '" y="' + (yRE + offs[placedSlot]) + '" text-anchor="middle">' + label + "</text>";
       out += "</g>";
