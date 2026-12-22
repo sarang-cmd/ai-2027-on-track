@@ -213,7 +213,7 @@
       up: [
         { d: "+3.5", t: "A Chinese merger or a Tianwan mega-campus is disclosed", note: "Both China political milestones flip from Behind to On track. Chapter 4 rises from 54 to 70." },
         { d: "+1.7", t: "The Pentagon actually scales its AI contracts", note: "Obligations grow well beyond 5.7% of the four $200 million ceilings and classified work expands." },
-        { d: "+0 today", t: "A controlled study confirms about 1.7x AI-driven acceleration", note: "The R&D milestone is already Ahead. The study would harden the 2027 outlook. Each new 2027 milestone scored On track adds about 1.4 points." }
+        { d: "+0 today", t: "A controlled study confirms about 1.7x AI-driven acceleration", note: "The R&D milestone is already Ahead. The study would harden the 2027 outlook. One new 2027 milestone scored On track adds about 0.4 points; all four scored On track would add about 1.4 points in total." }
       ],
       down: [
         { d: "-1.3", t: "The R&D acceleration estimate fails to replicate", note: "METR's finding depends on evidence Anthropic redacted. Ahead to On track is minus 1.3; to Behind, minus 3.0." },
