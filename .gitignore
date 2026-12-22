@@ -1,0 +1,5 @@
+node_modules/
+screenshots/
+tools/
+package.json
+package-lock.json
